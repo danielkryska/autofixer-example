@@ -1,0 +1,128 @@
+{
+  "profile": { "name": "Marta" },
+  "car": {
+    "id": "car-1",
+    "make": "Toyota",
+    "model": "Corolla",
+    "year": 2019,
+    "plate": "KR 12345",
+    "odometerKm": 118400,
+    "monthlyKm": 1200
+  },
+  "events": [
+    {
+      "id": "service",
+      "kind": "service",
+      "title": "Przegląd okresowy",
+      "detail": "Olej i filtr · interwał 15 000 km",
+      "note": "Ostatnia wymiana przy 105 000 km. Producent zaleca przegląd co 15 000 km lub co 12 miesięcy.",
+      "dueAt": "2026-12-24",
+      "dueKm": 118900
+    },
+    {
+      "id": "insurance",
+      "kind": "insurance",
+      "title": "Ubezpieczenie OC",
+      "detail": "Odnowienie polisy · porównaj ofertę",
+      "note": "Polisa kończy się 22 stycznia. Kilka dni na porównanie ofert wystarczy, żeby nie przepłacić.",
+      "dueAt": "2027-01-22"
+    },
+    {
+      "id": "inspection",
+      "kind": "inspection",
+      "title": "Badanie techniczne",
+      "detail": "Ważne do 3 lutego",
+      "note": "Termin w stacji warto zarezerwować z wyprzedzeniem — w lutym kolejki rosną.",
+      "dueAt": "2027-02-03"
+    },
+    {
+      "id": "wipers",
+      "kind": "wipers",
+      "title": "Pióra wycieraczek",
+      "detail": "Zima · sprawdź stan gumy",
+      "note": "Guma twardnieje po sezonie. Jeśli zostawia smugi, nowe pióra to zwykle kilkadziesiąt złotych.",
+      "dueAt": "2027-02-20"
+    },
+    {
+      "id": "tyres",
+      "kind": "tyres",
+      "title": "Opony letnie",
+      "detail": "Po sezonie zimowym · umów termin",
+      "note": "Opony letnie wracają, gdy średnia dobowa przekracza 7°C.",
+      "dueAt": "2027-03-15"
+    },
+    {
+      "id": "fluids",
+      "kind": "fluids",
+      "title": "Płyn hamulcowy",
+      "detail": "Wymiana co 2 lata · ostatnia 2025",
+      "note": "Producent zaleca wymianę co 2 lata, niezależnie od przebiegu.",
+      "dueAt": "2027-06-01"
+    }
+  ],
+  "spend": [
+    { "month": "2026-07-01", "totalPln": 380 },
+    { "month": "2026-08-01", "totalPln": 620, "note": "serwis i klocki" },
+    { "month": "2026-09-01", "totalPln": 410 },
+    { "month": "2026-10-01", "totalPln": 505, "note": "przegląd" },
+    { "month": "2026-11-01", "totalPln": 610, "note": "serwis" },
+    { "month": "2026-12-01", "totalPln": 412 }
+  ],
+  "insights": [
+    {
+      "id": "tyre-pressure",
+      "eyebrow": "ZIMA",
+      "title": "Ciśnienie spada z temperaturą",
+      "body": "Każde 10°C mniej to około 0,1 bara mniej w oponie. Sprawdź je, zanim przyjdzie mróz.",
+      "imageKey": "winterRoad"
+    },
+    {
+      "id": "spend-delta",
+      "eyebrow": "TWOJE DANE",
+      "kind": "spendDelta",
+      "imageKey": "garage"
+    },
+    {
+      "id": "cold-engine",
+      "eyebrow": "OSZCZĘDZANIE",
+      "title": "Zimny silnik pali więcej",
+      "body": "Pierwsze pięć minut jazdy zużywa nawet o 30% więcej paliwa. Delikatny start wystarczy, żeby różnica zniknęła.",
+      "imageKey": "engine"
+    },
+    {
+      "id": "road-salt",
+      "eyebrow": "ZIMA",
+      "title": "Sól zostaje w nadkolach",
+      "body": "Po zimowej trasie opłucz nadkola i progi czystą wodą. Rdza zaczyna się tam, gdzie sól zostaje na dłużej.",
+      "imageKey": "winterRoad"
+    },
+    {
+      "id": "city-brakes",
+      "eyebrow": "MIASTO",
+      "title": "Klocki lubią miasto",
+      "body": "Hamowanie co kilkaset metrów zużywa klocki szybciej niż trasa. Jeśli pedał wpada głębiej, sprawdź grubość okładzin.",
+      "imageKey": "engine"
+    },
+    {
+      "id": "wiper-year",
+      "eyebrow": "SPRZĘT",
+      "title": "Wycieraczki mają rok",
+      "body": "Guma twardnieje od słońca i mrozu. Jeśli zostawia smugi, nowe pióra to zwykle kilkadziesiąt złotych.",
+      "imageKey": "garage"
+    },
+    {
+      "id": "seven-degrees",
+      "eyebrow": "OPONY",
+      "title": "Siedem stopni to granica",
+      "body": "Poniżej 7°C opona letnia traci przyczepność szybciej niż zimowa. To sygnał, żeby zmienić ogumienie.",
+      "imageKey": "winterRoad"
+    },
+    {
+      "id": "service-share",
+      "eyebrow": "TWOJE DANE",
+      "title": "Serwis to 40% kosztów",
+      "body": "Od lipca serwis stanowi największą część Twoich wydatków. Rozłóż większe naprawy na miesiące bez przeglądu.",
+      "imageKey": "garage"
+    }
+  ]
+}

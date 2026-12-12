@@ -1,0 +1,13 @@
+# Local working plan — never committed
+PLAN.md
+
+# Expo / Node
+node_modules/
+.expo/
+dist/
+web-build/
+*.log
+.DS_Store
+
+# Claude Code hook cache
+.claude/hooks/.tests-signature
