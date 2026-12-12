@@ -2,9 +2,9 @@
 
 | | |
 | --- | --- |
-| Run | 2026-12-12 08:45–20:05 |
+| Run | 2026-12-12 08:45–20:40 |
 | Branch | `master` (rebuilt from the initial commit, then force-pushed) |
-| Release | [v1.0.0](https://github.com/danielkryska/autofixer-example/releases/tag/v1.0.0) |
+| Release | [v0.1.0](https://github.com/danielkryska/autofixer-example/releases/tag/v0.1.0) |
 | Scope | Build the Klucz MVP, tool the repository, publish the first release |
 | Evidence | `tsc --noEmit`, `eslint .`, 50 Jest tests, Expo Doctor 20/20, Android bundle export, [Release run 49013274611](https://github.com/danielkryska/autofixer-example/actions/runs/49013274611) |
 
@@ -43,30 +43,43 @@ force-push, update the conversations, and merge everything to master.
 ai: Rebuilt the history as seven conventional commits from a new root, keeping the license.
 Added `semantic-release` with changelog, version, git, and GitHub plugins and a release workflow
 that runs `npm run verify` on every master push. Moved `master` to the rebuilt history and
-force-pushed with `--force-with-lease`. The workflow published v1.0.0 with generated notes and a
-`CHANGELOG.md`. Updated the workflow actions to v7, confirmed a second green run, and recorded
-this file.
+force-pushed with `--force-with-lease`. The first workflow run published v1.0.0 with generated
+notes and a `CHANGELOG.md`. Updated the workflow actions to v7, confirmed a second green run, and
+recorded this file.
+
+user: Chores do not matter; docs and fixes are a 0.0.1 bump each, each feat is a 0.1.0 bump, and
+there is no 1.0.0 yet because no breaking change has happened.
+
+ai: Deleted the v1.0.0 release and tag, reset the package to 0.0.0, and tagged the license commit
+`v0.0.0` as the version baseline. Configured the analyzer so `feat` is minor, `fix` and `docs`
+are patch, and `chore` never releases; a breaking change remains the only path to 1.0.0. A
+dry-run confirmed the next release is 0.1.0.
 
 ## History
 
 | Commit | Message |
 | --- | --- |
-| `94ab418` | `chore(license): add the MIT license` |
+| `94ab418` | `chore(license): add the MIT license` (tagged `v0.0.0`) |
 | `1321f0b` | `docs(product): define the MVP requirements, architecture, and design` |
 | `a06b9f3` | `feat(app): build the readiness home screen and insight sheet` |
 | `7e09c40` | `test(domain): cover urgency, readiness, feed, and insights` |
 | `7af7b88` | `chore(tooling): wire Prettier, ESLint, and Claude Code hooks` |
 | `8b717b6` | `docs: document running, verifying, and releasing the app` |
 | `817578a` | `ci(release): publish GitHub releases from conventional commits` |
-| `888ad0c` | `chore(release): 1.0.0 [skip ci]` (semantic-release) |
+| `888ad0c` | `chore(release): 1.0.0 [skip ci]` (superseded; release and tag removed) |
 | `5bf1a76` | `ci(release): run the release workflow on current Actions` |
+| `341bc58` | `docs(process): record the implementation and first release` |
+| this commit | `fix(release): keep releases below 1.0.0 until a breaking change` |
+| this commit | `docs(process): correct the release record to 0.1.0` |
 
 ## Release
 
-- Tag and release: `v1.0.0`, created from `817578a`.
-- Changelog: generated from the `feat(app)` commit.
-- `CHANGELOG.md` and the version bump were committed back by `semantic-release`.
-- The workflow runs on pushes to `master`: `npm ci`, `npm run verify`, then `npx semantic-release`.
+- Version baseline: lightweight tag `v0.0.0` on the license commit, with no GitHub release.
+- First real release: `v0.1.0`, generated from the `feat(app)` commit.
+- Version rules: `feat` → minor (`0.1.0`, `0.2.0`, …); `fix` and `docs` → patch (`0.0.1`,
+  `0.1.1`, …); `chore` → no release. A breaking change is the only path to `1.0.0`.
+- Workflow: `npm ci`, `npm run verify`, then `npx semantic-release`.
+- `CHANGELOG.md` and the version bump are committed back by `semantic-release`.
 - npm publishing is disabled; releases are GitHub-only.
 - `actions/checkout@v7` and `actions/setup-node@v7` avoid the Node 20 deprecation warning.
 
@@ -74,8 +87,10 @@ this file.
 
 - The history is rebuilt from an orphan root so every commit, including the first, follows
   Conventional Commits; the license is preserved as `chore(license)`.
-- `semantic-release` owns versioning, the changelog, the tag, and the GitHub release; future
-  `feat` and `fix` commits on `master` cut releases automatically.
+- `semantic-release` owns versioning, the changelog, the tag, and the GitHub release.
+- The project stays below 1.0.0 until a breaking change; a zero baseline tag is used because
+  semantic-release otherwise starts at 1.0.0.
+- `docs` releases a patch on purpose; this means a documentation-only push cuts a release.
 - Prettier owns formatting and ESLint owns correctness; `eslint-config-prettier` prevents overlap.
 - Hooks are project-level in `.claude/settings.json`; the test signature cache is local.
 - The date formatter reports the real weekday: 2026-12-12 is a Saturday, not the Tuesday in the
