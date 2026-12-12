@@ -51,14 +51,20 @@ npm run verify     # lint + typecheck + unit tests
 
 ### Releases
 
-Commits follow [Conventional Commits](https://www.conventionalcommits.org/). Pushing to `master`
-runs [.github/workflows/release.yml](.github/workflows/release.yml): it installs, runs
-`npm run verify`, then `semantic-release` computes the next version from the commit types, writes
-`CHANGELOG.md`, tags the release and publishes a GitHub Release with generated notes
-(configuration: [.releaserc.json](.releaserc.json)).
+Commits follow [Conventional Commits](https://www.conventionalcommits.org/). On every push to
+`master`, [.github/workflows/release.yml](.github/workflows/release.yml) computes the next tag
+from the commit subjects:
 
-Use `feat:` for features and `fix:` for fixes; `chore:`, `docs:`, `test:` and `ci:` do not cut a
-release on their own.
+- each `feat:` adds one minor version
+- each `fix:` adds one patch version
+- a feat resets the patch count
+- `docs:`, `test:`, `chore:` and `ci:` do not cut a release on their own
+
+[.github/cliff.toml](.github/cliff.toml) generates the release notes with git-cliff, and the tag
+and GitHub Release are published from the workflow. Nothing is written back to the repository:
+there is no `CHANGELOG.md` and no release commit. A separate
+[ci workflow](.github/workflows/ci.yml) runs lint, typecheck and tests on pull requests and
+`master`.
 
 Haptics are wired to Expo's haptic engine. An emulator may not reproduce them; a physical device
 does.
