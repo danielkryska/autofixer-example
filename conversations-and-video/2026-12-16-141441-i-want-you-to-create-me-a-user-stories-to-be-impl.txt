@@ -1,0 +1,1940 @@
+
+> <ide_opened_file>The user opened the file c:\Users\danie\Desktop\autofixer-ex
+  ample\conversations\2026-12-12-0850-agent-setup.md in the IDE. This may or
+  may not be related to the current task.</ide_opened_file>
+
+> I want you to create me a user stories to be implemented some minimal mvp
+  app, create architecture and design md files for the app and requirements
+  based on the description, in the end dump the conversation, teh user storeis
+  write into spec folder as 000....spec
+
+  ----
+
+  the task from company
+  ----
+  ZADANIE
+
+  O co chodzi
+  Chcemy zobaczyć, jak wyobrażasz sobie ekran główny produktu z oferty i jak go
+  zbudujesz. Nie szukamy idealnej specyfikacji, tylko Twojego wyczucia smaku:
+  co pokazujesz na pierwszym ekranie, jak to wygląda, jak się porusza i jak
+  "czuje się" w dłoni.
+
+  Co zbudować
+  1. Aplikacja
+  - React Native z Expo, TypeScript.
+  - Uruchamia się w emulatorze iOS albo Android (npx expo start).
+  - Bez backendu i logowania. Dane trzymasz lokalnie (np. plik JSON z danymi
+  przykładowymi).
+
+  2. Ekran główny
+  - Twoja wizja: co kierowca widzi po otwarciu aplikacji.
+  - Trochę logiki, nie tylko statyczny obrazek, np. stan ekranu zależny od
+  danych, karty albo lista generowane z danych, prosta interakcja, która coś
+  zmienia na ekranie.
+
+  3. Przycisk i drawer
+  - Po kliknięciu przycisku wysuwa się drawer (panel od dołu albo z boku).
+  - W drawerze: losowy tekst (przy każdym otwarciu inny), obraz (dowolny) i
+  element wykresu (np. linia, słupki, wskaźnik).
+  - Animacja: płynna, z wyczuciem (np. sprężyste otwieranie, zamykanie gestem,
+  animowane pojawianie się elementów).
+  - Haptyka (np. expo-haptics): przy otwarciu, zamknięciu i tam, gdzie dodaje
+  wrażenia.
+  Możesz użyć dowolnych bibliotek, np. react-native-reanimated,
+  react-native-gesture-handler, @gorhom/bottom-sheet, expo-haptics,
+  react-native-svg, @shopify/react-native-skia, victory-native.
+
+  Jak pracować
+  - Tak jak na co dzień: z agentami AI (Claude Code, Cursor, Codex albo inne).
+  To jest oczekiwane, nie zakazane.
+  - Maksymalnie 2 godziny. Lepiej mniej, a dopracowane, niż dużo i surowe.
+  - Jeśli czegoś nie zdążysz, napisz w README, co byś zrobił(-a) dalej.
+
+  Co odesłać
+  - Link do repozytorium (GitHub albo inne).
+  - README: jak uruchomić projekt w emulatorze.
+  - Krótki opis decyzji (3–5 zdań): co pokazujesz na ekranie głównym i
+  dlaczego.
+  - Nagranie ekranu z emulatora (30–60 s): ekran główny i otwieranie drawera.
+  - OBOWIĄZKOWO: zrzut sesji z narzędzia AI, w którym budowałeś(-aś) aplikację,
+  z promptami i odpowiedziami (np. eksport rozmowy, w Claude Code: /export,
+  albo zrzuty ekranu całej sesji). Bez tego nie oceniamy zadania.
+  - Twój workflow z AI w kilku zdaniach: jakich narzędzi użyłeś(-aś), co
+  sprawdziłeś(-aś) i poprawiłeś(-aś) sam(a).
+
+  Co dalej
+  Z wybranymi osobami umówimy się na rozmowę. W jej trakcie przez ok. 30 minut
+  rozbudujesz swoją aplikację o małą rzecz, pracując z agentem AI i mówiąc na
+  głos, co robisz. Nie sprawdzamy, czy zdążysz, tylko jak myślisz i jak
+  prowadzisz agenta.
+
+  Jak oceniamy
+  - Smak i detale: typografia, odstępy, kolory, hierarchia.
+  - Ruch i haptyka: płynność, naturalne animacje, haptyka w sensownych
+  momentach.
+  - Pomysł na ekran główny: czy ma sens dla kierowcy.
+  - Kod i logika: czytelna struktura, typy, dane oddzielone od widoku.
+  - Workflow z AI: na podstawie zrzutu sesji.
+  - Komunikacja: README, opis decyzji, nagranie.
+  Jaki jest czas na dostarczenie rozwiązania? Oprócz opisu dotyczącego UI,
+  mógłbym poprosić również o jakieś przykłady user stories np
+
+  użytkownik powinien wiedzieć w każdej chwili ile zostało czasu do przerwy
+  przewidzianej zapisem prawa z sugerowanym miejscem postoju
+
+  Czy mam tylko sam wyłącznie na bazie oferty zbudować sobie takie user
+  storiesy i tylko i wyłącznie na tej podstawie zbudować widok? Jaka jest
+  najważniejsza funkcjonalność? Czy jest styl graficzny, który ma być budowany
+  na podstawie ekosystemu innych aplikacji lub design system/biblioteka
+  komponentów, która jest preferowana (no NG Prime, ...)? Czy aplikacja jest
+  dostarczana na podstawie b2b i ma być White label, czy tylko wewnętrzną?
+
+  Nie wiem na ile zaawansowane to ma być, ale chciałbym zrozumieć. Jak sam mam
+  zadecydować we wszystkim też git
+  dzięki za pytania. Poniżej odpowiedzi:
+
+  - Termin: 15.12 (7 dni od wysłania zadania). Limit pracy to 2 godziny.
+  - User stories: celowo ich nie dajemy. Zbuduj je sam na podstawie oferty i
+  opisz w README, to część oceny. Jedna uwaga do Twojego przykładu: chodzi o
+  prywatnego kierowcę, właściciela auta, nie o kierowcę zawodowego.
+  - Najważniejsza funkcja: Twoja decyzja. Ciekawi nas, co uznasz za
+  najważniejsze dla kierowcy i dlaczego.
+  - Styl graficzny: wolna ręka, nie ma wymaganego design systemu. Technologia
+  to React Native + Expo + TypeScript, biblioteki z listy w zadaniu.
+  - To nasz własny produkt dla kierowców, nie white label.
+  - Git: repo na GitHubie, publiczne albo prywatne z dostępem dla
+  maciekgastol-autfixer.
+  ----
+
+  oferta
+
+  ----
+  Rewolucja w motoryzacji zaczyna się od kierowcy
+
+  Motoryzacja zmienia się szybciej niż kiedykolwiek, a AI otwiera rzeczy, które
+  jeszcze niedawno były niemożliwe. Budujemy nowy produkt z jedną misją: dać
+  kierowcy niezależność.
+
+  Kim jesteśmy
+
+  Produkt powstaje w Autofixer, jednym z najszybciej rosnących marketplace'ów
+  części samochodowych w Polsce, który sprzedaje na rynkach w całej Europie.
+
+  ok. 52 mln € przychodu oczekiwanego w 2026 i ok. 1 mln zamówień rocznie
+
+  dodatnia EBITDA od połowy 2026, czyli rośniemy rentownie
+
+  3 mln € finansowania (X 2026) na ekspansję na kolejne rynki europejskie i na
+  nowe produkty AI dla kierowców
+
+  Pracujesz w małym zespole o charakterze startupu, z ludźmi od produktu,
+  którzy mają za sobą exity i wiedzą, jak zbudować coś od zera do skali.
+  Pracujemy szybko, blisko użytkownika, a Ty odpowiadasz za swoje rzeczy od
+  pomysłu do produkcji. Masz przy tym zaplecze firmy, która ma klientów, dane,
+  dostawców i dystrybucję w kilku krajach.
+
+  Kogo szukamy
+
+  Szukamy przede wszystkim postawy, a nie listy technologii. Kogoś, kto chce
+  się uczyć i budować, sam szuka odpowiedzi, a nowe tematy go wciągają, zamiast
+  przerażać. Wolimy osobę z mniejszym doświadczeniem i dużym głodem niż
+  eksperta, który już niczego nie chce sprawdzać.
+
+  Pracujesz w modelu AI-native: Claude Code, Cursor, Codex albo inne modele i
+  agenty to dla Ciebie podstawowe narzędzie, a nie ciekawostka. Z AI uczysz się
+  szybciej, budujesz szybciej i wiesz, kiedy sprawdzić jego wynik.
+
+  Co będziesz robić
+
+  Budować produkt end-to-end: aplikację mobilną, backend, dane i warstwę AI.
+
+  Projektować i rozwijać agentowe przepływy z LLM, które odpowiadają realnym
+  użytkownikom o realnych problemach, gdzie liczy się trafność.
+
+  Pracować na danych z produktu: analityka, eksperymenty, mierzenie, czy
+  funkcja naprawdę pomaga.
+
+  Wysyłać na produkcję często, w krótkich iteracjach, prosto z feedbacku
+  użytkowników.
+
+  Współtworzyć sposób pracy zespołu z AI: workflow, narzędzia, automatyzacje,
+  ewaluacje.
+
+  Co jest dla nas ważne
+
+  Chęć uczenia się i budowania: wchodzisz w nieznane tematy (mobile, backend,
+  dane, AI) i dowozisz, nawet jeśli robisz coś pierwszy raz.
+
+  Codzienna praca z agentami AI do kodowania i umiejętność pokazania, jak to
+  robisz.
+
+  Coś, co już zbudowałeś(-aś): w pracy, po godzinach albo na studiach. Liczy
+  się to, co działa, a nie lata w CV.
+
+  Myślenie produktowe: zaczynasz od problemu użytkownika, a nie od technologii.
+
+  Samodzielność i ownership: dowozisz bez rozpisanego na kroki ticketu i
+  pytasz, kiedy trzeba.
+
+  Dobra komunikacja po polsku i po angielsku.
+
+  Nasz stack, którego nie musisz znać w całości: TypeScript, React / React
+  Native (Expo), backend .NET, Postgres, LLM (prompty, tool use, agenty,
+  ewaluacje).
+
+  Mile widziane
+
+  Doświadczenie w budowie aplikacji mobilnych (Expo / React Native).
+
+  Znajomość telemetrii aplikacji mobilnych, np. Crashlytics.
+
+  Doświadczenie z e-commerce albo marketplace'ami.
+
+  Analityka produktowa (np. PostHog), eksperymenty, praca z danymi.
+
+  Zajawka motoryzacyjna (nie jest wymagana).
+
+  Co oferujemy
+
+  Realny wpływ: budujesz nowy produkt od wczesnej fazy razem z doświadczonymi
+  product builderami po exitach.
+
+  Pracę z najlepszymi modelami i narzędziami AI, z budżetem na nie.
+
+  Stabilność rentownej, szybko rosnącej firmy i tempo startupu.
+
+  Skalę europejską: produkt dla kierowców na wielu rynkach.
+
+  Wynagrodzenie: 12 000 - 27 000 PLN
+
+  Lokalizacja i model pracy: hybrydowo
+
+  Ubezpieczenie zdrowotne i karta sportowa
+
+  Jak aplikować
+
+  Aplikuj przyciskiem pod ogłoszeniem. W zgłoszeniu dodaj kilka zdań o swoim
+  workflow z AI i, jeśli możesz, link do czegoś, co udało Ci się zbudować w ten
+  sposób. To ważniejsze niż list motywacyjny. Dodaj kilka zdań o tym, jak
+  wygląda Twój workflow z AI, i, jeśli możesz, link do czegoś, co
+  zbudowałeś(-aś) w ten sposób. To ważniejsze niż list motywacyjny.
+
+  Proces: krótka rozmowa → zadanie praktyczne z agentem AI na żywo → rozmowa z
+  zespołem
+
+  Thought for 4s (ctrl+o to expand)
+
+● I'll start by understanding the repo's existing conventions before producing
+  anything.
+
+  Thought for 2m 22s, searched for 2 patterns, read 2 files, ran 1 shell command (ctrl+o to expand)
+
+● The repo is empty of product docs, so I'll build the full documentation set
+  from the brief and our conversation. Starting with the user-story spec.
+
+● Write(spec\000-mvp-user-stories.spec.md)
+  ⎿  Wrote 397 lines to spec\000-mvp-user-stories.spec.md
+       1 # 000 — MVP user stories: Klucz home screen
+       2
+       3 | | |
+       4 | --- | --- |
+       5 | Spec | `000-mvp-user-stories` |
+       6 | Status | Ready for implementation |
+       7 | Version | 1.0 |
+       8 | Date | 2026-12-12 |
+       9 | Owner | Daniel Kryska |
+      10 | Brief deadline | 2026-12-15 |
+     … +387 lines (ctrl+o to expand)
+
+  Thought for 1s (ctrl+o to expand)
+
+● Now the requirements document, with IDs and traceability.
+
+● Write(REQUIREMENTS.md)
+  ⎿  Wrote 176 lines to REQUIREMENTS.md
+       1 # Requirements — Klucz MVP
+       2
+       3 | | |
+       4 | --- | --- |
+       5 | Status | Approved for MVP build |
+       6 | Version | 1.0 |
+       7 | Date | 2026-12-12 |
+       8 | Owner | Daniel Kryska |
+       9 | Brief deadline | 2026-12-15 |
+      10 | Sources | Autofixer recruitment brief; company answers of 2026
+     … +167 lines (~10 KB) (ctrl+o to expand)
+
+  Thought for 16s (ctrl+o to expand)
+
+● Now the architecture document.
+
+● Write(ARCHITECTURE.md)
+  ⎿  Wrote 446 lines to ARCHITECTURE.md
+      1 # Architecture — Klucz MVP
+      2
+      3 | | |
+      4 | --- | --- |
+      5 | Status | Approved for MVP build |
+      6 | Version | 1.0 |
+      7 | Date | 2026-12-12 |
+      8 | Owner | Daniel Kryska |
+      9 | Related | [REQUIREMENTS.md](REQUIREMENTS.md) · [DESIGN.md](DESI
+        GN.md) · [spec/000-mvp-user-stories.spec.md](spec/000-mvp-user-st
+     … +438 lines (~19 KB) (ctrl+o to expand)
+
+  Thought for 1s (ctrl+o to expand)
+
+● Update(REQUIREMENTS.md)
+  ⎿  Added 1 line, removed 1 line
+      114 
+      115  | State | Condition | Hero label | Ring | Dot |
+      116  | --- | --- | --- | --- | --- |
+      117 -| Calm | No event ≤ 45 days and none within 5 000 km | *Wszyst
+          -ko pod kontrolą* | calm green | green |                       
+      117 +| Calm | No event overdue or soon (≤ 14 days / ≤ 1 000 km); up
+          +coming events may exist | *Wszystko pod kontrolą* | calm green
+          + | green |                                                    
+      118  | Soon | At least one event ≤ 14 days or ≤ 1 000 km, none over
+           due | *Jedna rzecz do ogarnięcia* / *N rzeczy do ogarnięcia* |
+            amber | amber |
+      119  | Overdue | At least one event past its date or mileage | *Cza
+           s działać* | red | red |
+      120 
+
+  Thought for 11s (ctrl+o to expand)
+
+● I need to make the card's expanded state carry a real "why" — adding a note
+  field to the data model and aligning the spec.
+
+● Update(ARCHITECTURE.md)
+  ⎿  Added 1 line
+      161    kind: CareEventKind;
+      162    title: string;             // "Przegląd okresowy"
+      163    detail: string;            // "Olej i filtr · interwał 15 00
+           0 km"
+      164 +  note?: string;             // why it matters now, 1–2 senten
+          +ces, shown when expanded                                      
+      165    dueAt?: IsoDate;           // date-based deadline
+      166    dueKm?: number;            // absolute odometer deadline
+      167  }
+
+● Update(spec\000-mvp-user-stories.spec.md)
+  ⎿  Added 3 lines, removed 3 lines
+      175 
+      176  **Acceptance criteria**
+      177 
+      178 -1. Tapping a card expands it in place with a layout animation 
+          -(~220 ms), showing the full reason                            
+      179 -   and the action *Odłóż na 7 dni*; only one card is expanded 
+          -at a time. Tapping it again (or                               
+      180 -   another card) collapses it.                                
+      178 +1. Tapping a card expands it in place with a layout animation 
+          +(~220 ms), showing the explanation                            
+      179 +   (`note`) and the action *Odłóż na 7 dni*; only one card is 
+          +expanded at a time. Tapping it again                          
+      180 +   (or another card) collapses it.                            
+      181  2. Pressing *Odłóż na 7 dni* removes the card, plays exactly o
+           ne success notification haptic,
+      182     reorders the feed and recomputes the score and state.
+      183  3. With the sample data, snoozing the service event moves the
+           score from 58 to 88, the label to
+
+  Thought for 12s (ctrl+o to expand)
+
+● Update(spec\000-mvp-user-stories.spec.md)
+  ⎿  Added 5 lines, removed 2 lines
+      198  1. The *Zajrzyj do auta* button opens the sheet to the 56 % de
+           tent with a spring, while the
+      199     backdrop fades to 50 % black; a medium impact haptic fires
+           at the start of the opening.
+      200  2. The sheet can be dragged to the 92 % detent and back.
+      201 -3. Content is, in order: insight (eyebrow, title, body), 16:9 
+          -photo, six-month cost chart, *Zamknij*                        
+      202 -   button; all of it fits the 56 % detent without scrolling in
+          - the sample data.                                             
+      201 +3. Content is, in order: insight (tag, title, body), 16:9 phot
+          +o, six-month cost chart; the *Zamknij*                        
+      202 +   button is pinned to the bottom of the sheet and is always v
+          +isible. At the opening detent the                             
+      203 +   insight and photo are visible and the chart header peeks ab
+          +ove the pinned footer; dragging to                            
+      204 +   92 % or scrolling within the sheet reveals the full chart. 
+          +Nothing is clipped without a scroll                           
+      205 +   affordance.                                                
+      206  4. While open, the screen behind does not scroll and is exclud
+           ed from accessibility focus; VoiceOver
+      207     focus moves to the sheet heading; Android back closes the s
+           heet.
+      208  5. Reopening after a close returns to 56 % and re-runs the ins
+           ight draw.
+
+  Thought for 7s (ctrl+o to expand)
+
+● Now the design document — the taste layer.
+
+● Write(DESIGN.md)
+  ⎿  Wrote 385 lines to DESIGN.md
+      1 # Design — Klucz MVP
+      2
+      3 | | |
+      4 | --- | --- |
+      5 | Status | Approved for MVP build |
+      6 | Version | 1.0 |
+      7 | Date | 2026-12-12 |
+      8 | Owner | Daniel Kryska |
+      9 | Related | [REQUIREMENTS.md](REQUIREMENTS.md) · [ARCHITECTURE.md
+        ](ARCHITECTURE.md) · [spec/000-mvp-user-stories.spec.md](spec/000
+     … +377 lines (~19 KB) (ctrl+o to expand)
+
+  Thought for 8s (ctrl+o to expand)
+
+● A consistency pass turned up one awkward edge (za 0 km). Fixing the rule in
+  both docs.
+
+● Update(ARCHITECTURE.md)
+  ⎿  Added 5 lines, removed 3 lines
+      264 
+      265  | Situation | Label |
+      266  | --- | --- |
+      267 -| Both, not overdue | `za 12 dni · 500 km` |                  
+      268 -| Date only | `za 41 dni` |                                   
+      269 -| Km only | `za 500 km` |                                     
+      267 +| Both, not overdue, positive | `za 12 dni · 500 km` |        
+      268 +| Both, one signal at zero | `dziś · 500 km` |                
+      269 +| Date only, positive | `za 41 dni` |                         
+      270 +| Km only, positive | `za 500 km` |                           
+      271 +| Date or km signal at zero | `dziś` |                        
+      272  | Overdue by date | `spóźnione o 3 dni` |
+      273  | Overdue by km | `spóźnione o 200 km` |
+      274 
+
+● Update(spec\000-mvp-user-stories.spec.md)
+  ⎿  Added 2 lines, removed 2 lines
+      160  1. A stepper row changes the odometer by 500 km per press and
+           formats it as *118 400 km*.
+      161  2. Every press fires a selection haptic and crossfades the num
+           ber.
+      162  3. Given the sample event due at 118 900 km, when the odometer
+            reaches 118 900 km, then the event's
+      163 -   km label shows *0 km*; one more press makes it overdue and 
+          -the screen switches to *Czas działać*                         
+      164 -   in the same update.                                        
+      163 +   km signal reads zero and its due label becomes *dziś · 500 
+          +km*; one more press makes it overdue                          
+      164 +   and the screen switches to *Czas działać* in the same updat
+          +e.                                                            
+      165  4. Score, card labels and feed order recompute with no reload;
+            events without a `dueKm` are
+      166     unaffected.
+      167  5. The value floors at 0 and is capped at 1 000 000.
+  Thought for 4s (ctrl+o to expand)
+
+● Update(ARCHITECTURE.md)
+  ⎿  Added 2 lines, removed 3 lines
+      264 
+      265  | Situation | Label |
+      266  | --- | --- |
+      267 -| Both, not overdue, positive | `za 12 dni · 500 km` |        
+      268 -| Both, one signal at zero | `dziś · 500 km` |                
+      267 +| Both signals positive, not overdue | `za 12 dni · 500 km` | 
+      268 +| The tighter signal is zero | `dziś` |                       
+      269  | Date only, positive | `za 41 dni` |
+      270  | Km only, positive | `za 500 km` |
+      271 -| Date or km signal at zero | `dziś` |                        
+      271  | Overdue by date | `spóźnione o 3 dni` |
+      272  | Overdue by km | `spóźnione o 200 km` |
+      273 
+
+● Update(spec\000-mvp-user-stories.spec.md)
+  ⎿  Added 2 lines, removed 2 lines
+      160  1. A stepper row changes the odometer by 500 km per press and
+           formats it as *118 400 km*.
+      161  2. Every press fires a selection haptic and crossfades the num
+           ber.
+      162  3. Given the sample event due at 118 900 km, when the odometer
+            reaches 118 900 km, then the event's
+      163 -   km signal reads zero and its due label becomes *dziś · 500 
+          -km*; one more press makes it overdue                          
+      164 -   and the screen switches to *Czas działać* in the same updat
+          -e.                                                            
+      163 +   due label becomes *dziś*; one more press makes it overdue a
+          +nd the screen switches to                                     
+      164 +   *Czas działać* in the same update.                         
+      165  4. Score, card labels and feed order recompute with no reload;
+            events without a `dueKm` are
+      166     unaffected.
+      167  5. The value floors at 0 and is capped at 1 000 000.
+
+  Thought for 4s (ctrl+o to expand)
+
+● Now the conversation dump, matching the repo's established turn format.
+
+● Write(conversations\2026-12-12-0857-mvp-spec.md)
+  ⎿  Wrote 58 lines to conversations\2026-12-12-0857-mvp-spec.md
+      1 # Conversation — 2026-12-12 08:57 — mvp spec and design docs
+      2
+      3 Format: one turn per actor; consecutive actions by the same actor
+         are aggregated into one turn.
+      4 Actions are written as prompts (imperative statements of what was
+         done).
+      5
+      6 user: "I want you to create me a user stories to be implemented s
+        ome minimal mvp app, create architecture and design md files for
+        the app and requirements based on the description, in the end dum
+     … +53 lines (~4 KB) (ctrl+o to expand)
+
+  Thought for 15s, searched for 2 patterns, ran 1 shell command (ctrl+o to expand)
+
+● Update(ARCHITECTURE.md)
+  ⎿  Added 2 lines, removed 2 lines
+      268  | The tighter signal is zero | `dziś` |
+      269  | Date only, positive | `za 41 dni` |
+      270  | Km only, positive | `za 500 km` |
+      271 -| Overdue by date | `spóźnione o 3 dni` |                     
+      272 -| Overdue by km | `spóźnione o 200 km` |                      
+      271 +| Overdue by date | `3 dni po terminie` |                     
+      272 +| Overdue by km | `200 km po terminie` |                      
+      273 
+      274  ### 7.2 Readiness and screen state
+      275 
+
+● Update(DESIGN.md)
+  ⎿  Added 1 line, removed 1 line
+      159  | --- | --- | --- | --- | --- |
+      160  | Calm | *Wszystko pod kontrolą* | *Najbliższe: ubezpieczenie
+           22 stycznia* | `calm` | Snoozed sample: 88 |
+      161  | Soon | *Jedna rzecz do ogarnięcia* / *N rzeczy do ogarnięcia
+           * | *Przegląd za 12 dni · 500 km* | `soon` | Sample: 58 |
+      162 -| Overdue | *Czas działać* | *Przegląd spóźniony o 3 dni* | `l
+          -ate` | Odometer pushed past 118 900 km |                      
+      162 +| Overdue | *Czas działać* | *Przegląd · 3 dni po terminie* | 
+          +`late` | Odometer pushed past 118 900 km |                    
+      163 
+      164  The feed uses the same ordering as the hero. An expanded card
+           shows the `note` (body 15/22,
+      165  `textMuted`) and a quiet action row *Odłóż na 7 dni* (text but
+           ton, `text` with `clock` icon),
+
+● Update(DESIGN.md)
+  ⎿  Added 1 line, removed 1 line
+      299  | Soon, one | *Jedna rzecz do ogarnięcia* |
+      300  | Soon, N | *N rzeczy do ogarnięcia* |
+      301  | Overdue | *Czas działać* |
+      302 -| Due label | *za 12 dni · 500 km*, *za 41 dni*, *spóźnione o 
+          -3 dni* |                                                      
+      302 +| Due label | *za 12 dni · 500 km*, *za 41 dni*, *3 dni po ter
+          +minie* |                                                      
+      303  | CTA | *Zajrzyj do auta* |
+      304  | Expanded action | *Odłóż na 7 dni* |
+      305  | All clear | *Nic pilnego.* |
+
+  Thought for 2s (ctrl+o to expand)
+
+● Update(ARCHITECTURE.md)
+  ⎿  Added 1 line, removed 1 line
+      282  | Condition | Label | State |
+      283  | --- | --- | --- |
+      284  | Any `overdue` | `Czas działać` | overdue |
+      285 -| Else any `soon` | 1 → `Jedna rzecz do ogarnięcia`; N → `N rz
+          -eczy do ogarnięcia` | soon |                                  
+      285 +| Else any `soon` | 1 → `Jedna rzecz do ogarnięcia`; 2–4 → `dw
+          +ie / trzy / cztery rzeczy do ogarnięcia`; ≥ 5 → `N rzeczy do o
+          +garnięcia` | soon |                                           
+      286  | Else | `Wszystko pod kontrolą` | calm |
+      287 
+      288  The ring shows `score`; the label is a count of pressing items
+           , so a screen can be calm at 88 while
+
+  Thought for 4s (ctrl+o to expand)
+
+● Done. The repo now has the full pre-implementation documentation set, all
+  cross-referenced by requirement and story IDs.
+
+  The product concept I chose
+
+  Klucz (working name) — a home screen for the private car owner, which is what
+  the company clarified matters. The bet: a driver at home doesn't need a map,
+  they need certainty about the car. So the screen is one verdict:
+
+  - Readiness score + state derived from data — Wszystko pod kontrolą / Jedna
+    rzecz do ogarnięcia / Czas działać
+  - Nearest deadline with days and km left
+  - Data-generated care feed sorted by urgency, every card carries its factual
+    reason
+  - Two interactions that change state: odometer ±500 km (can flip the screen to
+    overdue live) and snooze a handled card (sample: score 58 → 88, state →
+    calm)
+  - "Zajrzyj do auta" opens a bottom sheet: a different insight each open, a
+    photo, and a scrubbable six-month cost chart, with spring motion and a
+    mapped haptic set
+
+  Files created
+
+  File: spec/000-mvp-user-stories.spec.md
+  Contents: 10 Must + 2 Should + 4 Could stories with Given/When/Then
+    criteria, personas, cut line, 2 h budget, DoD, test plan
+  ────────────────────────────────────────
+  File: REQUIREMENTS.md
+  Contents: Constraints C-01–C-10, deliverables DL-01–DL-07, FR-01–FR-16,
+    NFR-01–NFR-10, state/copy table, traceability
+  ────────────────────────────────────────
+  File: ARCHITECTURE.md
+  Contents: Module tree, typed data model, urgency/readiness/feed/shuffle
+    rules with sample maths, decisions D-01–D-09, risks
+  ────────────────────────────────────────
+  File: DESIGN.md
+  Contents: Palette/type/spacing tokens, home and sheet anatomy, chart spec,
+    motion table, haptics map, Polish copy voice, a11y
+  ────────────────────────────────────────
+  File: conversations/2026-12-12-0857-mvp-spec.md
+  Contents: This session dumped in the repo's user: / ai: turn format, with
+    state for the next AI
+
+  Docs are in English (code and types English, UI copy Polish) — say the word if
+  you want them in Polish instead.
+
+  Two things to keep in mind: the conversation dump is the repo's resume record,
+  not the raw AI-session export the brief marks as mandatory — for that use
+  /export in Claude Code and store the output alongside it. And nothing is
+  committed yet, matching the earlier session.
+
+  Want me to implement the Must stories (US-01–US-09, US-11) against this
+  architecture?
+
+> <ide_opened_file>The user opened the file
+  c:\Users\danie\Desktop\autofixer-example\ARCHITECTURE.md in the IDE. This may
+  or may not be related to the current task.</ide_opened_file>
+
+> archtecture md is more for the high level decisions, like stack arch type
+  etc, strip the implementation details to gitignored plan.md for the next
+  agent to take it and implement
+
+  Thought for 36s, searched for 1 pattern (ctrl+o to expand)
+
+● You're right — architecture should hold decisions, not the implementation.
+  I'll split it: a high-level ARCHITECTURE.md, and an implementation-ready,
+  gitignored PLAN.md.
+
+● Write(ARCHITECTURE.md)
+  ⎿  Added 110 lines, removed 386 lines
+        2 
+        3  | | |
+        4  | --- | --- |
+        5 -| Status | Approved for MVP build |                           
+        6 -| Version | 1.0 |                                             
+        5 +| Status | Approved |                                         
+        6 +| Version | 1.1 |                                             
+        7  | Date | 2026-12-12 |
+        8  | Owner | Daniel Kryska |
+        9  | Related | [REQUIREMENTS.md](REQUIREMENTS.md) · [DESIGN.md](D
+           ESIGN.md) · [spec/000-mvp-user-stories.spec.md](spec/000-mvp-u
+           ser-stories.spec.md) |
+       10 
+       11 +This document records the architectural decisions behind the M
+          +VP: the style, the stack, the                                 
+       12 +quality attributes and the trade-offs. Implementation mechanic
+          +s — module tree, data model, domain                           
+       13 +rules, fixtures, tests and build order — live in the local, gi
+          +tignored working plan, not here.                              
+       14 +                                                              
+       15  ---
+       16 
+       13 -## 1. Context                                                 
+       17 +## 1. Purpose and forces                                      
+       18 
+       15 -The brief fixes the shape: one Expo + TypeScript app, no backe
+          -nd, no login, local sample data, one                          
+       16 -home screen, one drawer (`C-01`, `C-02`). The architecture the
+          -refore optimises for three things:                            
+       17 -**derived state over stored state**, **a small reviewable modu
+          -le tree**, and **motion that does not                         
+       18 -fight React**.                                                
+       19 +Klucz is a one-screen Expo app that tells a private car owner 
+          +whether the car is ready and what                             
+       20 +needs attention next, plus an insight sheet opened from a sing
+          +le button. Everything is local; there                         
+       21 +is no backend, no login and no persistence.                   
+       22 
+       20 -### System context                                            
+       23 +| Force | Consequence for the architecture |                  
+       24 +| --- | --- |                                                 
+       25 +| 2-hour effort budget | One screen, no navigation container, 
+          +no store library, reuse a sheet library and a hand-drawn chart
+          + |                                                            
+       26 +| No backend or login (`C-02`) | Read-only data bundled at bui
+          +ld time; session state in memory; no network boundary |       
+       27 +| Taste and feel are evaluated | Motion and typography are fir
+          +st-class concerns: animation on the UI thread, a tokenised vis
+          +ual layer |                                                   
+       28 +| Private car owner, not a professional driver | One verdict o
+          +n the home screen, not a dashboard; the drawer is an insight, 
+          +not a chat |                                                  
+       29 +| Demo must run in an emulator | No runtime permissions, deter
+          +ministic sample data, no external assets at runtime |         
+       30 +| Reviewability is part of the score | Small surface, pure dom
+          +ain layer, typed data, no speculative abstraction |           
+       31 
+       32 +---                                                           
+       33 +                                                              
+       34 +## 2. Architectural style                                     
+       35 +                                                              
+       36 +**Local-first, single-container mobile app with derived state.
+          +** One Expo application contains                              
+       37 +everything; the only data source is a read-only bundled file; 
+          +the only mutations are ephemeral                              
+       38 +session actions. There is no navigation layer, no server, no c
+          +lient store, no cache.                                        
+       39 +                                                              
+       40  ```
+       41        ┌───────────────────┐
+       24 -      │  Marta / Tomek    │                                   
+       42        │  private driver   │
+       43        └─────────┬─────────┘
+       44                  │ taps, drags, reads
+       45                  ▼
+       46     ┌─────────────────────────────┐          bundled at build t
+           ime
+       30 -   │  Klucz — Expo / RN app      │  reads   ┌─────────────────
+          -─────────┐                                                    
+       31 -   │  home screen + insight sheet│─────────►│  sample-data.jso
+          -n        │                                                    
+       47 +   │  Klucz — one Expo app       │  reads   ┌─────────────────
+          +─────────┐                                                    
+       48 +   │  home screen + insight sheet│─────────►│  sample JSON    
+          +         │                                                    
+       49     │  (single container)         │          │  profile, car, e
+           vents,   │
+       33 -   └─────────────────────────────┘          │  spend months, i
+          -nsights  │                                                    
+       50 +   └─────────────────────────────┘          │  spend, insights
+          +         │                                                    
+       51                                              └─────────────────
+           ─────────┘
+       52  ```
+       53 
+       37 -No external system, no network edge, no data store beyond the 
+          -bundled file. Session state (odometer,                        
+       38 -snoozes) lives in memory and is lost on restart — a deliberate
+          - v1 cut (`US-13`).                                            
+       54 +Inside the container, three responsibilities with a strict dir
+          +ection of dependency:                                         
+       55 
+       40 ----                                                           
+       56 +| Layer | Responsibility | Must not |                         
+       57 +| --- | --- | --- |                                           
+       58 +| **Data** | Provide typed read-only sample data; the only mod
+          +ule that knows the JSON file | Contain UI or business rules | 
+       59 +| **Domain** | Classify urgency, compute readiness, order the 
+          +feed, draw insights — pure functions with an injected clock | 
+          +Import React or touch the platform |                          
+       60 +| **Presentation** | Compose the home screen and the sheet, ow
+          +n ephemeral UI state, run motion from tokens | Contain busines
+          +s rules or date maths |                                       
+       61 +| **Platform adapters** | Guard haptics and font loading; no-o
+          +ps where unsupported | Encode policy or layout |              
+       62 
+       42 -## 2. Principles                                              
+       63 +Data flows one way: interaction → session action → recomputed 
+          +derived view → render. Nothing                                
+       64 +derived (urgency, score, labels, order) is stored, so a snooze
+          + or an odometer step cannot leave a                           
+       65 +stale value behind.                                           
+       66 
+       44 -1. **Data → derived state → view.** Nothing derived is stored;
+          - urgency, score, labels and order are                         
+       45 -   recomputed from events, odometer and today.                
+       46 -2. **Domain is pure and clock-injected.** Every rule is a func
+          -tion of `(data, session, today)`, so                          
+       47 -   date boundaries are unit-testable without mocking time.    
+       48 -3. **One screen, one sheet.** No router, no modal stack, no na
+          -vigation state.                                               
+       49 -4. **Motion on the UI thread.** Reanimated worklets and librar
+          -y-driven spring; no `Animated` on the                         
+       50 -   JS thread.                                                 
+       51 -5. **Tokens, not literals.** Colour, type, spacing and radii c
+          -ome from one file (DESIGN §3).                                
+       52 -6. **Cut, then document.** Anything not shipped is listed in t
+          -he README, never stubbed in the UI.                           
+       53 -                                                              
+       67  ---
+       68 
+       56 -## 3. Runtime shape                                           
+       69 +## 3. Stack                                                   
+       70 
+       58 -| Concern | Choice |                                          
+       59 -| --- | --- |                                                 
+       60 -| Platform | Expo SDK (installed with `npx create-expo-app`), 
+          -TypeScript strict |                                           
+       61 -| Navigation | None — `App.tsx` renders `HomeScreen` and the s
+          -heet portal |                                                 
+       62 -| Sheet | `@gorhom/bottom-sheet` v5 (`BottomSheetModal` + prov
+          -ider) |                                                       
+       63 -| Gestures | `react-native-gesture-handler` (root view + chart
+          - pan) |                                                       
+       64 -| Motion | `react-native-reanimated` (springs, entering animat
+          -ions, reduced motion) |                                       
+       65 -| Haptics | `expo-haptics` behind `src/platform/haptics.ts` | 
+       66 -| Chart | `react-native-svg` (hand-drawn bars), no chart libra
+          -ry |                                                          
+       67 -| Icons | `lucide-react-native` (ISC) |                       
+       68 -| Fonts | `@expo-google-fonts/inter`, `@expo-google-fonts/ibm-
+          -plex-mono`, held behind the splash |                          
+       69 -| State | `useReducer` for session state; component state for 
+          -sheet and chart selection |                                   
+       70 -| Storage | None in v1 |                                      
+       71 -| Tests | `jest-expo` + `@testing-library/react-native` (domai
+          -n tests first) |                                              
+       71 +| Concern | Choice | Why |                                    
+       72 +| --- | --- | --- |                                           
+       73 +| Platform and language | Expo, React Native, TypeScript stric
+          +t | Required by the brief; one codebase for iOS and Android | 
+       74 +| Navigation | None — one screen, one sheet | Nothing to navig
+          +ate to within a 2-hour scope |                                
+       75 +| Motion and gestures | Reanimated, gesture-handler | Spring p
+          +hysics and worklets on the UI thread; the feel is part of the 
+          +evaluation |                                                  
+       76 +| Drawer | `@gorhom/bottom-sheet` | Detents, spring, drag-to-d
+          +ismiss and accessibility without building a sheet by hand |   
+       77 +| Graphics | `react-native-svg` | The readiness ring and a six
+          +-bar chart need no chart engine |                             
+       78 +| Haptics | `expo-haptics` behind one adapter | Required by th
+          +e brief; guarded support and a reviewable haptic map |        
+       79 +| Typography | Inter + IBM Plex Mono via Expo Google Fonts | U
+          +I text and instrument-style numerals; both load locally |     
+       80 +| State | Local component state + one session reducer | The st
+          +ate is too small to justify a store |                         
+       81 +| Data | Bundled JSON; in-memory session | No backend allowed;
+          + deterministic demo; persistence is explicitly post-MVP |     
+       82 +| Tests | `jest-expo` on the domain layer | Rules are pure and
+          + clock-injected; UI verification is manual and recorded |     
+       83 
+       73 -Pin versions with `npx expo install` at build time; do not han
+          -d-pick versions that disagree with the                        
+       74 -Expo SDK. The sheet library is the riskiest dependency (`R-01`
+          -) — build the sheet opening before                            
+       75 -polishing the home screen.                                    
+       84 +Versions are pinned by `npx expo install` against the Expo SDK
+          + at build time — the stack names the                          
+       85 +libraries, not version numbers, because compatibility with the
+          + sheet library is the one real                                
+       86 +integration risk (§8).                                        
+       87 
+       88  ---
+       89 
+       79 -## 4. Module tree                                             
+       90 +## 4. Quality attributes                                      
+       91 
+       81 -```                                                           
+       82 -App.tsx                        providers, fonts, safe area, Ho
+          -meScreen                                                      
+       83 -src/                                                          
+       84 -  data/                                                       
+       85 -    sample-data.json           profile, car, 6 events, 6 spend
+          - months, 8 insights                                           
+       86 -    repository.ts              typed import + shape check (dev
+          --only), exports AppData                                       
+       87 -  domain/                                                     
+       88 -    models.ts                  Car, CareEvent, Insight, SpendM
+          -onth, AppData, SessionState                                   
+       89 -    dates.ts                   todayIso(), addDays(), calendar
+          -DaysBetween(), Polish date/month names                        
+       90 -    urgency.ts                 classify(event, car, today) → E
+          -ventStatus                                                    
+       91 -    readiness.ts               readiness(events, car, today) →
+          - score + label + state                                        
+       92 -    feed.ts                    openEvents, sortForFeed, dueLab
+          -el                                                            
+       93 -    insights.ts                ShuffleBag, resolveInsight (inc
+          -l. spend delta)                                               
+       94 -    home-view.ts               buildHomeView(data, session, to
+          -day) → HomeViewModel                                          
+       95 -  state/                                                      
+       96 -    session.ts                 reducer: odometer(delta), snooz
+          -e(id)                                                         
+       97 -    use-home-view.ts           useMemo composition of domain +
+          - session                                                      
+       98 -  platform/                                                   
+       99 -    haptics.ts                 guarded expo-haptics wrapper (w
+          -eb no-op)                                                     
+      100 -  ui/                                                         
+      101 -    tokens.ts                  colors, type, spacing, radii (D
+          -ESIGN §3)                                                     
+      102 -    text.tsx                   AppText variants bound to token
+          -s                                                             
+      103 -    PressableScale.tsx         press-in scale, 120 ms         
+      104 -    ReadinessRing.tsx          SVG ring with animated dashoffs
+          -et                                                            
+      105 -    Button.tsx                 bone primary / quiet secondary 
+      106 -    icons.ts                   kind → lucide icon mapping     
+      107 -  features/                                                   
+      108 -    home/                                                     
+      109 -      HomeScreen.tsx           composition, sheet trigger, ope
+          -n counter                                                     
+      110 -      Header.tsx               greeting, date, car chip       
+      111 -      StatusCard.tsx           ring + label + due line + odome
+          -ter stepper                                                   
+      112 -      OdometerStepper.tsx      ±500 km, selection haptics     
+      113 -      FeedSection.tsx          section header, cards, all-clea
+          -r row                                                         
+      114 -      CareCard.tsx             collapsed / expanded / snoozing
+      115 -      BottomCTA.tsx            sticky *Zajrzyj do auta*       
+      116 -    insight/                                                  
+      117 -      InsightSheet.tsx         BottomSheetModal, detents, back
+          -drop, close haptics                                           
+      118 -      InsightBlock.tsx         eyebrow, title, body           
+      119 -      InsightImage.tsx         16:9 local photo per imageKey  
+      120 -      SpendChart.tsx           SVG bars, average line, scrub, 
+          -selection haptics                                             
+      121 -  motion/                                                     
+      122 -    springs.ts                 named configs (DESIGN §6)      
+      123 -__tests__/                                                    
+      124 -  urgency.test.ts                                             
+      125 -  readiness.test.ts                                           
+      126 -  feed.test.ts                                                
+      127 -  insights.test.ts                                            
+      128 -  dates.test.ts                                               
+      129 -  fixtures.ts                  calm / soon / overdue / empty f
+          -ixtures                                                       
+      130 -```                                                           
+       92 +In priority order — the order matters when they conflict.     
+       93 
+      132 -Rule of thumb: a file that renders is under ~120 lines; a doma
+          -in file has no React import.                                  
+       94 +| Attribute | Target | Architectural response |               
+       95 +| --- | --- | --- |                                           
+       96 +| **Feel** | 60 fps motion, no jank while the sheet drags | An
+          +imate on the UI thread; React state changes only on discrete e
+          +vents (bar change, step, open), never per frame |             
+       97 +| **Simplicity** | A reviewer can read the whole app in one si
+          +tting | No router, no store, no backend, no chart library, no 
+          +abstraction until a second use exists |                       
+       98 +| **Testability** | Date and score boundaries are provable | D
+          +omain is pure with an injected `today`; fixtures cover calm, s
+          +oon, overdue and empty |                                      
+       99 +| **Accessibility** | Usable with VoiceOver and reduced motion
+          + | Labels, contrast tokens, 44 pt targets, motion gated centra
+          +lly |                                                         
+      100 +| **Portability** | Runs on iOS and Android without permission
+          +s | Safe-area layout, no native modules beyond the Expo-suppor
+          +ted set |                                                     
+      101 +| **Reviewability** | Data, rules and view are visibly separat
+          +e | Layer boundaries in §2; typed models; tokens instead of li
+          +terals |                                                      
+      102 
+      103  ---
+      104 
+      136 -## 5. Data model                                              
+      105 +## 5. Decisions                                               
+      106 
+      138 -```ts                                                         
+      139 -// domain/models.ts                                           
+      140 -export type IsoDate = string; // "2026-12-12", local civil dat
+          -e, no time                                                    
+      107 +| ID | Decision | Alternatives | Why | Consequence |          
+      108 +| --- | --- | --- | --- | --- |                               
+      109 +| D-01 | One screen, no router | expo-router, React Navigation
+          + | No second destination exists; a router adds state and bundl
+          +e for no demo value | Adding a real second screen later introd
+          +uces a routing layer |                                        
+      110 +| D-02 | Use `@gorhom/bottom-sheet` for the drawer | Hand-roll
+          +ed Reanimated sheet | Spring, detents, gesture dismissal, back
+          +drop and accessibility for free within the budget | Version co
+          +upling with Reanimated/gesture-handler is the main integration
+          + risk |                                                       
+      111 +| D-03 | Bundle sample JSON; keep session state in memory | As
+          +yncStorage, SQLite, mocked API | The brief allows local JSON; 
+          +deterministic demo; persistence is a `Could` | Odometer and sn
+          +oozes reset on restart |                                      
+      112 +| D-04 | Derive urgency, score and order at render time | Stor
+          +e derived fields on events | One source of truth; no stale sta
+          +te after snooze or mileage change; trivial date tests | Everyt
+          +hing relevant recomputes on each session change (cheap at this
+          + size) |                                                      
+      113 +| D-05 | Pure domain layer, no React | Rules inside hooks or c
+          +omponents | Rules are the testable core and the reviewers' mai
+          +n code signal | The presentation needs small view-model adapte
+          +rs |                                                          
+      114 +| D-06 | Hand-drawn SVG chart | victory-native, Skia | Six sta
+          +tic bars; full control of the look; no extra native dependency
+          + | Scrub interaction and its accessibility label are built by 
+          +hand |                                                        
+      115 +| D-07 | Curated insight pool with one locally computed insigh
+          +t | LLM call, fake chat UI | No backend is allowed; computed c
+          +opy keeps the insight honest without claiming AI | The pool is
+          + finite; a real insight service slots in behind the same contr
+          +act later |                                                   
+      116 +| D-08 | Dark-first, fully tokenised theme | Light and dark no
+          +w | The instrument-cluster mood and the photo direction; focus
+          + over coverage | A light theme is a token swap postponed to `U
+          +S-15` |                                                       
+      117 +| D-09 | All haptics behind one adapter | Direct `expo-haptics
+          +` calls | One guard for unsupported platforms and one reviewab
+          +le haptic map | One indirection at each call site |           
+      118 
+      142 -export interface Profile {                                    
+      143 -  name: string;              // "Marta"                       
+      144 -}                                                             
+      145 -                                                              
+      146 -export interface Car {                                        
+      147 -  id: string;                                                 
+      148 -  make: string;              // "Toyota"                      
+      149 -  model: string;             // "Corolla"                     
+      150 -  year: number;                                               
+      151 -  plate: string;             // "KR 12345"                    
+      152 -  odometerKm: number;        // 118_400                       
+      153 -  monthlyKm: number;         // 1_200 — used for copy only in 
+          -v1                                                            
+      154 -}                                                             
+      155 -                                                              
+      156 -export type CareEventKind =                                   
+      157 -  | 'service' | 'inspection' | 'insurance' | 'tyres' | 'wipers
+          -' | 'fluids';                                                 
+      158 -                                                              
+      159 -export interface CareEvent {                                  
+      160 -  id: string;                                                 
+      161 -  kind: CareEventKind;                                        
+      162 -  title: string;             // "Przegląd okresowy"           
+      163 -  detail: string;            // "Olej i filtr · interwał 15 00
+          -0 km"                                                         
+      164 -  note?: string;             // why it matters now, 1–2 senten
+          -ces, shown when expanded                                      
+      165 -  dueAt?: IsoDate;           // date-based deadline           
+      166 -  dueKm?: number;            // absolute odometer deadline    
+      167 -}                                                             
+      168 -                                                              
+      169 -export interface SpendMonth {                                 
+      170 -  month: IsoDate;            // first day of the month        
+      171 -  totalPln: number;                                           
+      172 -  note?: string;             // "serwis i klocki"             
+      173 -}                                                             
+      174 -                                                              
+      175 -export type ImageKey = 'engine' | 'winterRoad' | 'garage';    
+      176 -                                                              
+      177 -export interface Insight {                                    
+      178 -  id: string;                                                 
+      179 -  eyebrow: string;           // "ZIMA", "TWOJE DANE"          
+      180 -  title: string;                                              
+      181 -  body?: string;             // static copy                   
+      182 -  kind?: 'spendDelta';       // body generated from spend mont
+          -hs                                                            
+      183 -  imageKey: ImageKey;                                         
+      184 -}                                                             
+      185 -                                                              
+      186 -export interface AppData {                                    
+      187 -  profile: Profile;                                           
+      188 -  car: Car;                                                   
+      189 -  events: CareEvent[];                                        
+      190 -  spend: SpendMonth[];                                        
+      191 -  insights: Insight[];                                        
+      192 -}                                                             
+      193 -                                                              
+      194 -export interface SessionState {                               
+      195 -  odometerKm: number;                                         
+      196 -  snoozedUntil: Record<string, IsoDate>;                      
+      197 -}                                                             
+      198 -```                                                           
+      199 -                                                              
+      200 -`repository.ts` is the only module that knows the JSON file. I
+          -t returns `AppData`; a dev-only                               
+      201 -assertion catches a missing field early. No runtime schema lib
+          -rary — the file is ours.                                      
+      202 -                                                              
+      119  ---
+      120 
+      205 -## 6. Data flow                                               
+      121 +## 6. Deliberately absent                                     
+      122 
+      207 -```                                                           
+      208 -sample-data.json ──► repository ──► AppData ─────────────┐    
+      209 -                                                          │   
+      210 -session reducer (odometer, snoozes) ──► SessionState ─────┤   
+      211 -                                                          ▼   
+      212 -                                        buildHomeView(data, se
+          -ssion, today)   [pure]                                        
+      213 -                                          ├─ car, profile, tod
+          -ay                                                            
+      214 -                                          ├─ statuses = classi
+          -fy(event)                                                     
+      215 -                                          ├─ score, label, sta
+          -te                                                            
+      216 -                                          ├─ feed = sort(open 
+          -statuses)                                                     
+      217 -                                          └─ allClear         
+      218 -                                                          │   
+      219 -                            ┌─────────────────────────────┼───
+          -──────────────────────┐                                       
+      220 -                            ▼                             ▼   
+          -                      ▼                                       
+      221 -                       Header / StatusCard          FeedSectio
+          -n            BottomCTA                                        
+      222 -                                                        │     
+      223 -                                   tap card → local expandedId
+          - (component state)                                            
+      224 -                                   tap snooze → dispatch({type
+          -:'snooze'})                                                   
+      225 -                                                              
+      226 -open sheet ──► drawInsight(bag) ──► InsightSheet (keyed by ope
+          -nCount)                                                       
+      227 -                                     ├─ InsightBlock   (resolv
+          -ed insight)                                                   
+      228 -                                     ├─ InsightImage   (imageK
+          -ey → asset)                                                   
+      229 -                                     └─ SpendChart     (data.s
+          -pend, local selection)                                        
+      230 -```                                                           
+      231 -                                                              
+      232 -`buildHomeView` runs inside a single `useMemo` keyed on `[data
+          -, session, today]`. Components below it                       
+      233 -are memoised and receive view models, not raw data.           
+      234 -                                                              
+      235 ----                                                           
+      236 -                                                              
+      237 -## 7. Domain rules (normative)                                
+      238 -                                                              
+      239 -### 7.1 Urgency                                               
+      240 -                                                              
+      241 -All date maths uses calendar days between local midnights, imp
+          -lemented through                                              
+      242 -`Date.UTC(y, m, d)` differences in `dates.ts` — never by subtr
+          -acting timestamps, which breaks on DST.                       
+      243 -                                                              
+      244 -For one event and the current odometer `o`:                   
+      245 -                                                              
+      246 -```                                                           
+      247 -daysLeft = dueAt   ? calendarDaysBetween(today, dueAt) : null 
+      248 -kmLeft   = dueKm   ? dueKm - o                        : null  
+      249 -```                                                           
+      250 -                                                              
+      251 -Classification, using the **tighter** signal when both exist: 
+      252 -                                                              
+      253 -| Band | Condition | Weight |                                 
+      123 +| Absent | Why | Where it would go |                          
+      124  | --- | --- | --- |
+      255 -| `overdue` | `daysLeft < 0` or `kmLeft < 0` | 55 |           
+      256 -| `soon` | `daysLeft ≤ 14` or `kmLeft ≤ 1 000` | 30 |         
+      257 -| `upcoming` | `daysLeft ≤ 45` or `kmLeft ≤ 5 000` | 12 |     
+      258 -| `later` | otherwise | 0 |                                   
+      125 +| Backend, API client | Not allowed by the brief | Repository 
+          +becomes a network boundary (§7) |                             
+      126 +| Auth, user accounts | Single local profile | Profile source 
+          +behind the repository |                                       
+      127 +| Router | One screen, one sheet | Introduced with the first g
+          +enuinely separate screen |                                    
+      128 +| Store library | Session state is two fields | Reducer grows 
+          +or a store arrives with real async state |                    
+      129 +| Persistence | Explicitly a `Could` (`US-13`) | Reducer persi
+          +stence adapter |                                              
+      130 +| Chart library | Six bars do not justify one | Replaced only 
+          +if chart types multiply |                                     
+      131 +| Analytics, notifications | Out of MVP scope | Platform adapt
+          +ers beside haptics |                                          
+      132 +| Light theme | Focus | Token map swap (`US-15`) |            
+      133 
+      260 -An event with neither a date nor a mileage is excluded at the 
+          -repository boundary (dev assertion) —                         
+      261 -it could never become urgent.                                 
+      262 -                                                              
+      263 -Due label, composed from the signals that exist:              
+      264 -                                                              
+      265 -| Situation | Label |                                         
+      266 -| --- | --- |                                                 
+      267 -| Both signals positive, not overdue | `za 12 dni · 500 km` | 
+      268 -| The tighter signal is zero | `dziś` |                       
+      269 -| Date only, positive | `za 41 dni` |                         
+      270 -| Km only, positive | `za 500 km` |                           
+      271 -| Overdue by date | `3 dni po terminie` |                     
+      272 -| Overdue by km | `200 km po terminie` |                      
+      273 -                                                              
+      274 -### 7.2 Readiness and screen state                            
+      275 -                                                              
+      276 -```                                                           
+      277 -score = clamp(100 - Σ weight(open events), 0, 100)            
+      278 -```                                                           
+      279 -                                                              
+      280 -Snoozed events are excluded before summing. Label and colour s
+          -tate:                                                         
+      281 -                                                              
+      282 -| Condition | Label | State |                                 
+      283 -| --- | --- | --- |                                           
+      284 -| Any `overdue` | `Czas działać` | overdue |                  
+      285 -| Else any `soon` | 1 → `Jedna rzecz do ogarnięcia`; 2–4 → `dw
+          -ie / trzy / cztery rzeczy do ogarnięcia`; ≥ 5 → `N rzeczy do o
+          -garnięcia` | soon |                                           
+      286 -| Else | `Wszystko pod kontrolą` | calm |                     
+      287 -                                                              
+      288 -The ring shows `score`; the label is a count of pressing items
+          -, so a screen can be calm at 88 while                         
+      289 -an `upcoming` event exists. `upcoming` never colours the scree
+          -n — it only lowers the score and                              
+      290 -appears in the feed.                                          
+      291 -                                                              
+      292 -Sample data yields:                                           
+      293 -                                                              
+      294 -| Event | Due | Band | Weight |                               
+      295 -| --- | --- | --- | --- |                                     
+      296 -| Przegląd okresowy | 2026-12-24 · 118 900 km | soon | 30 |   
+      297 -| Ubezpieczenie OC | 2027-01-22 | upcoming | 12 |             
+      298 -| Badanie techniczne | 2027-02-03 | later | 0 |               
+      299 -| Pióra wycieraczek | 2027-02-20 | later | 0 |                
+      300 -| Opony | 2027-03-15 | later | 0 |                            
+      301 -| Płyn hamulcowy | 2027-06-01 | later | 0 |                   
+      302 -                                                              
+      303 -Score = 100 − 42 = **58**, label *Jedna rzecz do ogarnięcia* (
+          -calm-green is not used because the                            
+      304 -service event is `soon`). Snoozing the service event gives **8
+          -8** and *Wszystko pod kontrolą* — the                         
+      305 -demo moment in `US-05`.                                       
+      306 -                                                              
+      307 -### 7.3 Feed order                                            
+      308 -                                                              
+      309 -`openEvents` drops snoozed events (`snoozedUntil[id] > today`)
+          - and sorts by:                                                
+      310 -                                                              
+      311 -1. band rank `overdue < soon < upcoming < later`;             
+      312 -2. `daysLeft` ascending, `null` last;                         
+      313 -3. `kmLeft` ascending, `null` last;                           
+      314 -4. `id` for stability.                                        
+      315 -                                                              
+      316 -The nearest event for the hero is the first element of the sam
+          -e sorted array. Feed and hero can                             
+      317 -never disagree.                                               
+      318 -                                                              
+      319 -### 7.4 Insight selection                                     
+      320 -                                                              
+      321 -`ShuffleBag` keeps ids in a ref for the session: Fisher–Yates 
+          -shuffle on first use and after                                
+      322 -exhaustion. The last drawn id is pushed to a non-first slot be
+          -fore reshuffling, so an insight never                         
+      323 -repeats on two consecutive opens, and every insight appears on
+          -ce per cycle.                                                 
+      324 -                                                              
+      325 -`resolveInsight(insight, data)` fills the one dynamic template
+          - (`kind: 'spendDelta'`): latest month                         
+      326 -against the previous, delta in PLN and percent, and the latest
+          - month's note. With fewer than two                            
+      327 -spend months it returns the fallback static insight. A missing
+          - or empty pool yields a constant                              
+      328 -fallback object — the sheet never renders an empty block.     
+      329 -                                                              
+      330 -### 7.5 Odometer session                                      
+      331 -                                                              
+      332 -Bounds `0 … 1 000 000`. The reducer steps by ±500. `today` com
+          -es from `dates.todayIso()` in the app                         
+      333 -and is passed in explicitly by tests.                         
+      334 -                                                              
+      134  ---
+      135 
+      337 -## 8. State                                                   
+      136 +## 7. Evolution                                               
+      137 
+      339 -| State | Owner | Lifetime |                                  
+      340 -| --- | --- | --- |                                           
+      341 -| Odometer override, snoozes | `useReducer` in `App` (session)
+          - | App process; reset on restart |                            
+      342 -| Expanded card id | `HomeScreen` local state | Until another 
+          -card is tapped |                                              
+      343 -| Sheet open, open count | `HomeScreen` local state | Session 
+          -|                                                             
+      344 -| Insight drawn | `HomeScreen` state, set in the open handler 
+          -| One sheet open |                                            
+      345 -| Chart selection | `SpendChart` local state | Reset on close/
+          -reopen |                                                      
+      138 +The architecture is expected to change in a known direction; e
+          +ach step is local to one boundary.                            
+      139 
+      347 -There is no context beyond the session reducer and no store li
+          -brary. Props carry view models down.                          
+      348 -                                                              
+      349 ----                                                           
+      350 -                                                              
+      351 -## 9. Rendering, motion and haptics                           
+      352 -                                                              
+      353 -- **Ring:** `Animated.createAnimatedComponent(Circle)` with `u
+          -seAnimatedProps` on                                           
+      354 -  `strokeDashoffset`; circumference `2πr`. First mount animate
+          -s 0 → score; later changes spring                             
+      355 -  from the current value.                                     
+      356 -- **Sheet:** `BottomSheetModal` with `snapPoints={['56%','92%'
+          -]}`, `enablePanDownToClose`,                                  
+      357 -  a backdrop fading to 50 % black, and `animationConfigs` set 
+          -to the sheet spring (DESIGN §6).                              
+      358 -  `HomeScreen` increments `openCount` on open; sheet content i
+          -s keyed by it so the entrance stagger                         
+      359 -  replays per open without replaying on detent changes.       
+      360 -- **Stagger:** Reanimated entering animations (`FadeInDown`) o
+          -n four blocks with 60 ms steps; with                          
+      361 -  reduced motion, opacity-only `FadeIn` and no transform.     
+      362 -- **Chart:** pan gesture with `Gesture.Pan()` on a `GestureDet
+          -ector`; x → bar index                                         
+      363 -  `clamp(floor(x / slotWidth), 0, 5)`. `setState` and haptic f
+          -ire only when the index changes.                              
+      364 -  Bars are static SVG; no worklet writes React state per frame
+          -.                                                             
+      365 -- **Haptics:** every call goes through `platform/haptics.ts`, 
+          -which returns a resolved promise and                          
+      366 -  swallows unsupported-platform errors. Moments: sheet open (m
+          -edium), sheet close (light), snooze                           
+      367 -  (success), odometer step (selection), chart bar change (sele
+          -ction). Nothing on scroll or press-in.                        
+      368 -- **Reduce motion:** `useReducedMotion()` gates transforms and
+          - stagger; the sheet keeps the library                         
+      369 -  spring but without content choreography.                    
+      370 -                                                              
+      371 -Exact numbers and rationale live in [DESIGN.md](DESIGN.md) §6–
+          -§7; this document fixes the mechanism,                        
+      372 -not the taste.                                                
+      373 -                                                              
+      374 ----                                                           
+      375 -                                                              
+      376 -## 10. Testing and gates                                      
+      377 -                                                              
+      378 -| Layer | What is tested | Test file |                        
+      140 +| Trigger | Change | Untouched |                              
+      141  | --- | --- | --- |
+      380 -| `dates.ts` | day diff at month ends, DST week, ISO formattin
+          -g | `dates.test.ts` |                                         
+      381 -| `urgency.ts` | band boundaries at 0/14/15/45/46 days and 0/1
+          - 000/1 001/5 000/5 001 km; km overrides date when tighter | `u
+          -rgency.test.ts` |                                             
+      382 -| `readiness.ts` | weights, snooze exclusion, label pluralisat
+          -ion, overdue precedence | `readiness.test.ts` |               
+      383 -| `feed.ts` | comparator ordering, stable ties, snoozed filter
+          -ing | `feed.test.ts` |                                        
+      384 -| `insights.ts` | bag: no immediate repeat, full cycle, fallba
+          -ck; spend delta maths | `insights.test.ts` |                  
+      385 -| UI | smoke render of `HomeScreen` with sample data (sheet om
+          -itted) | optional, only if budget remains |                   
+      142 +| Persist session (`US-13`) | Add a storage adapter behind the
+          + session reducer | Domain, presentation |                     
+      143 +| Real AI insight service | Replace the pool resolver with an 
+          +async source behind the same `Insight` contract | Sheet layout
+          +, insight block |                                             
+      144 +| Second car (`US-14`) | Repository returns cars keyed by id; 
+          +the car chip becomes a switcher | Home composition |          
+      145 +| Parts marketplace link | A care card gains an action that op
+          +ens a product URL | Domain rules |                            
+      146 +| Light theme (`US-15`) | Swap the token map | Components |   
+      147 +| Reminders | Notification adapter next to haptics | Domain | 
+      148 
+      387 -Gates before delivery:                                        
+      149 +The invariant: **the domain never learns about transport, stor
+          +age or platform**, so these changes                           
+      150 +never touch the rules.                                        
+      151 
+      389 -```                                                           
+      390 -npx tsc --noEmit                                              
+      391 -npx eslint .                                                  
+      392 -npm test                                                      
+      393 -npx expo start          # manual checklist in the spec §9     
+      394 -```                                                           
+      395 -                                                              
+      152  ---
+      153 
+      398 -## 11. Decisions                                              
+      154 +## 8. Risks                                                   
+      155 
+      400 -| ID | Decision | Alternatives considered | Why |             
+      401 -| --- | --- | --- | --- |                                     
+      402 -| D-01 | One screen, no router | `expo-router`, React Navigati
+          -on | Nothing to navigate to; a router adds state and bundle fo
+          -r no demo value. |                                            
+      403 -| D-02 | `@gorhom/bottom-sheet` | Hand-rolled Reanimated sheet
+          - | Spring, detents, gesture dismissal, backdrop and accessibil
+          -ity for free; the 2 h budget cannot buy a better custom sheet.
+          - |                                                            
+      404 -| D-03 | Hand-drawn SVG bars | `victory-native`, Skia | Six st
+          -atic bars need no chart engine; total control of the look, no 
+          -extra native dependency. |                                    
+      405 -| D-04 | Bundled JSON + in-memory session | AsyncStorage, SQLi
+          -te, mocked API | The brief allows local JSON; persistence is a
+          - `Could`. Memory state keeps the demo deterministic. |        
+      406 -| D-05 | Derived state, injected clock | Store urgency on the 
+          -event | One source of truth; date tests are trivial; no stale 
+          -score after snooze or odometer change. |                      
+      407 -| D-06 | Dark-only palette behind tokens | Light/dark now | Da
+          -rk reads as an instrument cluster and suits the photo; a light
+          - theme is a token swap later (`US-15`). |                     
+      408 -| D-07 | Curated insight pool, one locally computed | Calls to
+          - an LLM, fake chat | No backend is allowed; computed numbers k
+          -eep the insight honest and data-aware without claiming AI. |  
+      409 -| D-08 | Haptics behind one wrapper | Direct `expo-haptics` ca
+          -lls | One place to guard platform support and to keep the hapt
+          -ic map reviewable. |                                          
+      410 -| D-09 | Google-font loading behind splash | System fonts | Ty
+          -pography carries the taste score; two weights of two families 
+          -stay under budget. |                                          
+      411 -                                                              
+      412 ----                                                           
+      413 -                                                              
+      414 -## 12. Risks                                                  
+      415 -                                                              
+      156  | ID | Risk | Mitigation |
+      157  | --- | --- | --- |
+      418 -| R-01 | `@gorhom/bottom-sheet`, Reanimated and gesture-handle
+          -r versions disagree | Install with `npx expo install`, build t
+          -he sheet opening first, keep the lib at its documented Expo pa
+          -iring |                                                       
+      419 -| R-02 | Haptics are imperceptible or absent in an emulator | 
+          -Map them in the README, try a device for the recording, never 
+          -let the UI depend on them |                                   
+      420 -| R-03 | 2 h budget overrun | MoSCoW cut line in the spec §7; 
+          -drop US-10, then parts of US-12 |                             
+      421 -| R-04 | Sample dates go stale after the deadline window | Dat
+          -es are authored for 2026-12-12; README states the demo window;
+          - tests use relative fixtures |                                
+      422 -| R-05 | Hermes date/locale differences | Own Polish month/wee
+          -kday tables in `dates.ts`; no `Intl` dependency |             
+      423 -| R-06 | Photo licensing | Unsplash licence, attribution in th
+          -e README, assets compressed to ≤ 200 KB |                     
+      158 +| R-01 | Sheet / Reanimated / gesture-handler versions disagre
+          +e | Install through the Expo SDK, build the sheet first, do no
+          +t hand-pick versions |                                        
+      159 +| R-02 | Emulator haptics are imperceptible or absent | Never 
+          +depend on haptics for feedback; note the limitation and try a 
+          +device for the recording |                                    
+      160 +| R-03 | Two-hour budget overrun | MoSCoW cut line: drop a `Sh
+          +ould` (stagger, then parts of accessibility), never a `Must` s
+          +ilently |                                                     
+      161 +| R-04 | Sample dates go stale after the deadline window | Dat
+          +a is authored for the 2026-12-12 demo; the README states the w
+          +indow; tests use relative fixtures |                          
+      162 +| R-05 | Photo licensing | Unsplash licence with attribution i
+          +n the README; assets bundled locally |                        
+      163 +| R-06 | Scope drifts into a dashboard or a chat | The design 
+          +keeps one verdict and one insight surface; anything else goes 
+          +to the README backlog |                                       
+      164 
+      165  ---
+      166 
+      427 -## 13. What comes after the MVP                               
+      167 +## 9. Verification                                            
+      168 
+      429 -| Next | Why |                                                
+      430 -| --- | --- |                                                 
+      431 -| Persist snoozes and odometer | Sessions reset today; a drive
+          -r expects their state to survive (`US-13`). |                 
+      432 -| Real insight service | An LLM with car context behind the sa
+          -me `Insight` contract; the sheet does not change. |           
+      433 -| More cars | The car chip becomes a switcher (`US-14`). |    
+      434 -| Reminders and notifications | The value is in the deadline, 
+          -not only in the screen. |                                     
+      435 -| Autofixer link for parts | The marketplace is the company's 
+          -advantage; a care card can lead to the right part. |          
+      436 -| Light theme and localisation | Token swap and string extract
+          -ion (`US-15`). |                                              
+      437 -| Analytics | Measure opens, snoozes and insight reads to know
+          - whether the verdict helps. |                                 
+      438 -                                                              
+      439 ----                                                           
+      440 -                                                              
+      441 -## 14. Build and run                                          
+      442 -                                                              
+      443 -```                                                           
+      444 -npm install                                                   
+      445 -npx expo start        # then press "i" (iOS simulator) or "a" 
+          -(Android emulator)                                            
+      446 -```                                                           
+      447 -                                                              
+      448 -No environment variables, no backend, no seeded database beyon
+          -d `src/data/sample-data.json`.                                
+      169 +The domain layer is pure and unit-tested at the date and score
+          + boundaries; motion, haptics and                              
+      170 +layout are verified manually in the emulator and in a 30–60 s 
+          +recording. The evidence map per                               
+      171 +requirement is in [REQUIREMENTS.md](REQUIREMENTS.md) §9. Exact
+          + commands, fixtures, module layout                            
+      172 +and build order are implementation-level and live in the local
+          +, gitignored working plan.                                    
+
+  Thought for 27s (ctrl+o to expand)
+
+● Write(PLAN.md)
+  ⎿  Wrote 507 lines to PLAN.md
+       1 # Local working plan — never committed
+       2
+       3 # Plan — Klucz MVP implementation
+       4
+       5 | | |
+       6 | --- | --- |
+       7 | Status | Ready for the implementing agent |
+       8 | Date | 2026-12-12 |
+       9 | Budget | 2 hours build + delivery (recording, README) |
+      10 | Audience | The next AI agent (or the developer) implementing t
+     … +498 lines (~21 KB) (ctrl+o to expand)
+
+● Write(.gitignore)
+  ⎿  Wrote 10 lines to .gitignore
+       1 # Local working plan — never committed
+       2 PLAN.md
+       3
+       4 # Expo / Node
+       5 node_modules/
+       6 .expo/
+       7 dist/
+       8 web-build/
+       9 *.log
+      10 .DS_Store
+
+  Thought for 4s (ctrl+o to expand)
+
+● Now repointing the tracked docs away from the removed sections, and aligning
+  the hero copy with what the plan actually renders.
+
+● Update(REQUIREMENTS.md)
+  ⎿  Added 1 line, removed 1 line
+      161  | FR-02–FR-09 (derivation, feed, snooze, odometer) | Unit test
+           s with fixed clock and fixtures; states visible in the recordi
+           ng |
+      162  | FR-10–FR-14 (sheet, insight, chart, motion) | Recording 20–5
+           5 s; manual checklist |
+      163  | FR-16, NFR-03 (accessibility) | Manual VoiceOver pass; reduc
+           ed-motion run |
+      164 -| NFR-04, NFR-05, NFR-10 (code quality) | `tsc`, lint, review;
+          - small module tree in ARCHITECTURE §4 |                       
+      164 +| NFR-04, NFR-05, NFR-10 (code quality) | `tsc`, lint, review;
+          + layer boundaries in ARCHITECTURE §2 |                        
+      165  | C-08, DL-07 (budget, next steps) | README *what I would do n
+           ext* |
+      166 
+      167  ---
+
+● Update(spec\000-mvp-user-stories.spec.md)
+  ⎿  Added 2 lines, removed 1 line
+      105  1. Given the bundled sample data, when the app opens, then the
+            header shows *Cześć, Marta*, today
+      106     in Polish (*wtorek, 12 grudnia*) and the car as *Toyota Cor
+           olla · KR 12345*.
+      107  2. Then the status card shows the readiness score (`58` in the
+            sample), the state label
+      108 -   (*Jedna rzecz do ogarnięcia*) and the nearest open event (*
+          -Przegląd za 12 dni · 500 km*).                                
+      108 +   (*Jedna rzecz do ogarnięcia*), and the nearest open event w
+          +ith its due label                                             
+      109 +   (*Przegląd okresowy*, *za 12 dni · 500 km*).               
+      110  3. Given the same data and clock, when the screen re-renders,
+           then the score and state are
+      111     identical — both are derived at render time and never store
+           d.
+      112  4. Only the ring arc and the 6 pt status dot carry status colo
+           ur; the card surface stays neutral
+
+● Update(spec\000-mvp-user-stories.spec.md)
+  ⎿  Added 1 line, removed 1 line
+      113     (DESIGN §4.3).
+      114 
+      115  **Data:** `car`, `profile`, `events` from `sample-data.json`.
+      116 -**Refs:** FR-01–03, ARCHITECTURE §7.                          
+      116 +**Refs:** FR-01–03, REQUIREMENTS §6.                          
+      117 
+      118  ### US-02 — Care feed generated from data
+      119 
+● Update(spec\000-mvp-user-stories.spec.md)
+  ⎿  Added 1 line, removed 1 line
+      131  5. No card is hardcoded in a component.
+      132 
+      133  **Data:** `events`.
+      134 -**Refs:** FR-04, FR-05, ARCHITECTURE §7.3.                    
+      134 +**Refs:** FR-04, FR-05.                                       
+      135 
+      136  ### US-03 — Screen state reflects the data
+      137 
+
+● Update(spec\000-mvp-user-stories.spec.md)
+  ⎿  Added 1 line, removed 1 line
+      149  4. The ring fills from 0 with a spring on first mount; afterwa
+           rds it springs to the new value when
+      150     data or the odometer changes; plain re-renders do not re-an
+           imate.
+      151 
+      152 -**Refs:** FR-03, FR-06, DESIGN §4.2, ARCHITECTURE §7.2.       
+      152 +**Refs:** FR-03, FR-06, DESIGN §4.2, REQUIREMENTS §6.         
+      153 
+      154  ### US-04 — Odometer update recomputes urgency
+      155 
+
+● Update(spec\000-mvp-user-stories.spec.md)
+  ⎿  Added 1 line, removed 1 line
+      167     unaffected.
+      168  5. The value floors at 0 and is capped at 1 000 000.
+      169 
+      170 -**Refs:** FR-07, ARCHITECTURE §7.1, §8.                       
+      170 +**Refs:** FR-07.                                              
+      171 
+      172  ### US-05 — Expand and snooze a care item
+      173 
+
+● Update(spec\000-mvp-user-stories.spec.md)
+  ⎿  Added 1 line, removed 1 line
+      208     focus moves to the sheet heading; Android back closes the s
+           heet.
+      209  5. Reopening after a close returns to 56 % and re-runs the ins
+           ight draw.
+      210 
+      211 -**Refs:** FR-10, FR-12, FR-13, DESIGN §5, ARCHITECTURE §9.    
+      211 +**Refs:** FR-10, FR-12, FR-13, DESIGN §5.                     
+      212 
+      213  ### US-07 — A different insight on every open
+      214 
+
+● Update(spec\000-mvp-user-stories.spec.md)
+  ⎿  Added 1 line, removed 1 line
+      225  4. If the pool is empty or malformed, a fallback insight rende
+           rs — the sheet never shows an empty
+      226     block.
+      227 
+      228 -**Refs:** FR-11, ARCHITECTURE §7.4.                           
+      228 +**Refs:** FR-11, C-02.                                        
+      229 
+      230  ### US-08 — Scrub the cost chart
+      231 
+
+● Update(spec\000-mvp-user-stories.spec.md)
+  ⎿  Added 2 lines, removed 2 lines
+      243     there is no y-axis label clutter and no legend.
+      244  4. The chart exposes one accessible label that summarises the
+           range, the average and the selected
+      245     month.
+      246 -5. Dragging never re-renders the whole sheet per pixel — selec
+          -tion state changes only on index                              
+      247 -   changes (ARCHITECTURE §9).                                 
+      246 +5. Dragging stays responsive and updates the readout only when
+          + the selected bar changes — no                                
+      247 +   per-pixel work on the React tree.                          
+      248 
+      249  **Refs:** FR-12, DESIGN §5.2.
+      250 
+
+  Thought for 3s (ctrl+o to expand)
+
+● Update(DESIGN.md)
+  ⎿  Added 3 lines, removed 3 lines
+      126  │  ┌────────────────────────────────────┐  │  surface, r20, p2
+           0
+      127  │  │  ╭───────╮    Jedna rzecz do       │  │
+      128  │  │  │  58   │    ogarnięcia           │  │  H3 (soon amber d
+           ot above)
+      129 -│  │  │  ▁▁▁  │    za 12 dni · 500 km   │  │  mono 13 textMute
+          -d                                                             
+      130 -│  │  ╰───────╯                         │  │  ring 104 / strok
+          -e 8                                                           
+      131 -│  │                                    │  │                  
+      129 +│  │  │  ▁▁▁  │    Przegląd okresowy    │  │  meta 13 textMute
+          +d                                                             
+      130 +│  │  ╰───────╯    za 12 dni · 500 km   │  │  mono 13         
+      131 +│  │                                    │  │  ring 104 / strok
+          +e 8                                                           
+      132  │  │  PRZEBIEG   −   118 400 km   +     │  │  hairline above,
+           44 pt targets
+      133  │  └────────────────────────────────────┘  │
+      134  │                                          │
+
+● Update(DESIGN.md)
+  ⎿  Couldn't edit file
+
+  Thought for 3s, read 1 file (ctrl+o to expand)
+
+● Update(DESIGN.md)
+  ⎿  Added 7 lines, removed 6 lines
+      152 
+      153  ### 4.2 States
+      154 
+      155 -The status card is identical in structure across states; only 
+          -the label, due line, ring arc and dot                         
+      156 -change. The dot sits above the label, 6 pt, with the matching 
+          -status colour.                                                
+      155 +The status card is identical in structure across states; only 
+          +the label, the nearest event title and                        
+      156 +its due label, the ring arc and the dot change. The dot sits a
+          +bove the label, 6 pt, with the                                
+      157 +matching status colour.                                       
+      158 
+      158 -| State | Hero label | Due line | Ring / dot | Example |      
+      159 +| State | Hero label | Nearest event · due | Ring / dot | Exam
+          +ple |                                                         
+      160  | --- | --- | --- | --- | --- |
+      160 -| Calm | *Wszystko pod kontrolą* | *Najbliższe: ubezpieczenie 
+          -22 stycznia* | `calm` | Snoozed sample: 88 |                  
+      161 -| Soon | *Jedna rzecz do ogarnięcia* / *N rzeczy do ogarnięcia
+          -* | *Przegląd za 12 dni · 500 km* | `soon` | Sample: 58 |     
+      162 -| Overdue | *Czas działać* | *Przegląd · 3 dni po terminie* | 
+          -`late` | Odometer pushed past 118 900 km |                    
+      161 +| Calm | *Wszystko pod kontrolą* | *Ubezpieczenie OC · za 41 d
+          +ni* | `calm` | Snoozed sample: 88 |                           
+      162 +| Soon | *Jedna rzecz do ogarnięcia* / *N rzeczy do ogarnięcia
+          +* | *Przegląd okresowy · za 12 dni · 500 km* | `soon` | Sample
+          +: 58 |                                                        
+      163 +| Overdue | *Czas działać* | *Przegląd okresowy · 3 dni po ter
+          +minie* | `late` | Odometer pushed past 118 900 km |           
+      164 
+      165  The feed uses the same ordering as the hero. An expanded card
+           shows the `note` (body 15/22,
+      166  `textMuted`) and a quiet action row *Odłóż na 7 dni* (text but
+           ton, `text` with `clock` icon),
+
+  Thought for 2s (ctrl+o to expand)
+
+● Update(conversations\2026-12-12-0857-mvp-spec.md)
+  ⎿  Added 21 lines
+      41    pretending everything fits at 56 %; defined the zero-km due l
+          abel as *dziś*.
+      42  - Leave all files uncommitted, consistent with the earlier conv
+          ersation.
+      43 
+      44 +user: "archtecture md is more for the high level decisions, lik
+         +e stack arch type etc, strip the implementation details to giti
+         +gnored plan.md for the next agent to take it and implement"    
+      45 +                                                               
+      46 +ai:                                                            
+      47 +- Rewrite `ARCHITECTURE.md` around the forces, the architectura
+         +l style (local-first single container,                         
+      48 +  layered client, derived state), stack choices, quality attrib
+         +utes, decisions D-01–D-09,                                     
+      49 +  deliberately absent capabilities, evolution paths, risks and 
+         +verification.                                                  
+      50 +- Remove implementation-level material from it: file tree, Type
+         +Script model, urgency/readiness                                
+      51 +  algorithms, state ownership, rendering mechanics, test cases,
+         + commands and build order.                                     
+      52 +- Create `PLAN.md` as the local working plan with everything th
+         +e implementing agent needs:                                    
+      53 +  scaffold commands and dependencies, module tree, types, sampl
+         +e-data contract, domain algorithms,                            
+      54 +  presentation mechanics, accessibility implementation, tests a
+         +nd gates, 2 h build order, delivery                            
+      55 +  checklist and handoff notes.                                 
+      56 +- Add `.gitignore` with `PLAN.md` plus Expo/Node artifacts so t
+         +he plan is never committed.                                    
+      57 +- Repoint tracked references to the removed ARCHITECTURE sectio
+         +ns: spec refs now cite FR ids,                                 
+      58 +  REQUIREMENTS §6 or DESIGN; the requirements evidence row cite
+         +s the layer boundaries; no tracked                             
+      59 +  Markdown links to `PLAN.md`.                                 
+      60 +- Align the hero copy with what the plan renders: the status ca
+         +rd shows the state label, then the                             
+      61 +  nearest event title and its due label; updated the DESIGN wir
+         +eframe and state table and the US-01                           
+      62 +  acceptance criterion.                                        
+      63 +- Leave everything uncommitted.                                
+      64 +                                                               
+      65  ## State for the next AI
+      66 
+      67  - Files created: `spec/000-mvp-user-stories.spec.md`, `REQUIREM
+          ENTS.md`, `ARCHITECTURE.md`,
+
+  Thought for 2s (ctrl+o to expand)
+
+● Update(conversations\2026-12-12-0857-mvp-spec.md)
+  ⎿  Added 7 lines, removed 4 lines
+      65  ## State for the next AI
+      66 
+      67  - Files created: `spec/000-mvp-user-stories.spec.md`, `REQUIREM
+          ENTS.md`, `ARCHITECTURE.md`,
+      68 -  `DESIGN.md`, this conversation file.                         
+      69 -- Next implementation step: build `Must` stories US-01–US-09 an
+         -d US-11 against ARCHITECTURE §4–§9,                            
+      70 -  starting with the Expo scaffold, tokens, sample JSON, domain 
+         -functions and their unit tests; then                           
+      71 -  the home screen, then the sheet and chart. US-10 and US-12 ar
+         -e Should.                                                      
+      68 +  `DESIGN.md`, this conversation file; local only: `PLAN.md` (g
+         +itignored) and `.gitignore`.                                   
+      69 +- Next implementation step: follow `PLAN.md` §11. Scaffold the 
+         +Expo app, add tokens and sample data,                          
+      70 +  write and test the domain rules, build the home screen, then 
+         +the sheet and chart, then polish.                              
+      71 +  Build `Must` stories US-01–US-09 and US-11; US-10 and US-12 a
+         +re `Should`.                                                   
+      72 +- Document split to preserve: `ARCHITECTURE.md` holds only high
+         +-level decisions (style, stack,                                
+      73 +  quality attributes, decision register, evolution); `PLAN.md` 
+         +is the gitignored implementation                               
+      74 +  handoff; tracked Markdown must not link to it.               
+      75  - Decisions to preserve: single screen without a router; `@gorh
+          om/bottom-sheet`; hand-drawn SVG
+      76    chart; bundled JSON plus in-memory session state; derived sta
+          te with an injected clock; dark-only
+      77    tokens; curated insight pool with one locally computed spend
+          insight; haptics behind one wrapper.
+
+  Thought for 6s, ran 1 shell command (ctrl+o to expand)
+
+● Update(spec\000-mvp-user-stories.spec.md)
+  ⎿  Added 2 lines, removed 2 lines
+      269 
+      270  **Acceptance criteria**
+      271 
+      272 -1. Given no open events (empty data or everything snoozed), th
+          -e hero shows the calm label, the                              
+      273 -   derived score and *Najbliższe: …* for the next later event 
+          -when one exists.                                              
+      272 +1. Given no open events (empty data or everything snoozed), th
+          +e hero shows the calm label                                   
+      273 +   *Wszystko pod kontrolą* and the derived score, with no near
+          +est-event line.                                               
+      274  2. The feed section is replaced by one calm row — *Nic pilnego
+           .* — with no fake cards and no empty
+      275     list chrome.
+      276  3. The CTA still opens the sheet.
+
+● Update(DESIGN.md)
+  ⎿  Added 1 line, removed 1 line
+      167  separated by a hairline. Collapsed cards never show more than
+           two lines.
+      168 
+      169  All-clear: the section under *NA CO ZWRÓCIĆ UWAGĘ* becomes one
+            row — *Nic pilnego.* — at meta size
+      170 -with `textMuted`, no card, no icon. The hero stays calm.      
+      170 +with `textMuted`, no card, no icon. The hero stays calm and dr
+          +ops the nearest-event line.                                   
+      171 
+      172  ### 4.3 Components
+      173 
+
+  Thought for 9s, read 1 file (ctrl+o to expand)
+
+● Tightening a few details in the plan and one wording slip in the architecture.
+
+● Update(ARCHITECTURE.md)
+  ⎿  Added 1 line, removed 1 line
+      51                                              └──────────────────
+          ────────┘
+      52  ```
+      53 
+      54 -Inside the container, three responsibilities with a strict dire
+         -ction of dependency:                                           
+      54 +Inside the container, four responsibilities with a strict direc
+         +tion of dependency:                                            
+      55 
+      56  | Layer | Responsibility | Must not |
+      57  | --- | --- | --- |
+
+● Update(PLAN.md)
+  ⎿  Added 3 lines, removed 2 lines
+      48    @gorhom/bottom-sheet expo-haptics react-native-svg expo-font
+          \
+      49    expo-splash-screen react-native-safe-area-context
+      50  npm i @expo-google-fonts/inter @expo-google-fonts/ibm-plex-mono
+           lucide-react-native
+      51 -npx expo install jest-expo jest @types/jest -- --dev           
+      52 -npm i -D @testing-library/react-native eslint-config-expo      
+      51 +npx expo install jest-expo                                     
+      52 +npm i -D jest @types/jest @testing-library/react-native        
+      53 +npx expo lint          # scaffolds ESLint on first run         
+      54  ```
+      55 
+      56  - Add the Reanimated Babel plugin only if the installed SDK sti
+          ll requires it; follow the library's
+
+● Update(PLAN.md)
+  ⎿  Added 1 line, removed 1 line
+      73    data/
+      74      sample-data.json           profile, car, 6 events, 6 spend
+          months, 8 insights
+      75      repository.ts              typed import + dev-time shape as
+          sertion; exports AppData
+      76 -    assets.ts                  imageKey → require("../assets/in
+         -sights/…"), alt texts                                          
+      76 +    assets.ts                  imageKey → require("../../assets
+         +/insights/…"), alt texts                                       
+      77    domain/
+      78      models.ts                  types below
+      79      dates.ts                   ISO date maths, Polish weekday/m
+          onth names, formatters
+
+● Update(PLAN.md)  ⎿  Added 1 line, removed 1 line
+      360 
+      361  | State | Owner | Reset |
+      362  | --- | --- | --- |
+      363 -| Odometer, snoozes | `useReducer` in `App` / `HomeScreen` | A
+          -pp restart |                                                  
+      363 +| Odometer, snoozes | `useReducer` in `HomeScreen` | App resta
+          +rt |                                                          
+      364  | Expanded card id | `HomeScreen` | Another card tapped |
+      365  | Sheet open count, current insight | `HomeScreen` | Session |
+      366  | Chart selection | `SpendChart` | Sheet close/reopen |
+
+● Update(PLAN.md)
+  ⎿  Added 2 lines, removed 2 lines
+      388 
+      389  `Svg` 104 × 104, track `line` 8 pt, arc status colour, linecap
+            round, rotated −90°.
+      390  `AnimatedCircle` + `useAnimatedProps`; `progress` shared value
+            starts at 0; a `useEffect` on
+      391 -`score` sets `withSpring(score / 100, springs.ring)` (D-04). `
+          -dashoffset = circumference * (1 - progress)`.                 
+      392 -With reduced motion, set the value directly.                  
+      391 +`score` sets `withSpring(score / 100, springs.ring)` (DESIGN §
+          +6).                                                           
+      392 +`dashoffset = circumference * (1 - progress)`. With reduced mo
+          +tion, set the value directly.                                 
+      393 
+      394  ### 8.3 Stagger
+      395 
+
+● Update(PLAN.md)
+  ⎿  Added 2 lines, removed 2 lines
+      435  - Card: role button, `accessibilityState={{ expanded }}`, hint
+            `Pokazuje szczegóły i akcję`.
+      436  - CTA: `Zajrzyj do auta, otwiera panel`.
+      437  - Sheet: `accessibilityViewIsModal`, focus the title on open,
+           return focus to the CTA on close.
+      438 -- Chart: one label `Koszty od lipca do grudnia 2026: od 380 do
+          - 620 złotych, średnio 490. Wybrany                            
+      439 -  grudzień: 412 złotych.`                                     
+      438 +- Chart: one label summarising the computed range, average and
+          + selected month (sample: `Koszty od                           
+      439 +  lipca do grudnia 2026: od 380 do 620 złotych, średnio 490. W
+          +ybrany grudzień: 412 złotych.`).                              
+      440  - Reduced motion from `useReducedMotion()` gates all transform
+           s.
+      441  - Dynamic type: `maxFontSizeMultiplier` 1.4 on body, 1.2 on nu
+           merals; hero label wraps.
+      442 
+
+  Thought for 4s, ran 1 shell command (ctrl+o to expand)
+
+● Done — the split is in place.
+
+  ARCHITECTURE.md — high-level only
+
+  Now records: forces and constraints → local-first single-container style →
+  four layer responsibilities → stack choices → quality attributes in priority
+  order → decisions D-01–D-09 with alternatives and consequences → deliberately
+  absent capabilities → evolution paths → architectural risks → verification
+  approach. Version 1.1.
+
+  Removed from it: module tree, TypeScript model, urgency/readiness algorithms,
+  state ownership, rendering mechanics, test cases, commands, build order.
+
+  PLAN.md — implementation handoff, gitignored
+
+  Contains everything the next agent needs to build without guessing:
+
+  - Scaffold commands, dependency list, app config, provider order, font loading
+  - File tree, full TypeScript contracts
+  - Exact sample-data contract (6 events with notes, 6 spend months, 8 insights,
+    expected score 58)
+  - Domain algorithms: date maths, urgency bands and weights, due-label rules,
+    readiness labels and Polish plurals, feed comparator, shuffle bag,
+    spend-delta copy, session reducer
+  - Sheet/ring/stagger/chart/haptics mechanics, accessibility labels
+  - Unit test cases, gates, 2-hour build order, delivery checklist, handoff
+    notes
+
+  .gitignore now ignores PLAN.md plus Expo/Node artifacts — git check-ignore
+  confirms it, and it does not appear in git status.
+
+  Consistency fixes
+
+  - Tracked docs no longer cite the removed ARCHITECTURE sections; spec refs now
+    point to FR ids, REQUIREMENTS §6 or DESIGN.
+  - No tracked Markdown links to PLAN.md (repo convention).
+  - Aligned the hero with what the plan renders: state label, then nearest event
+    title and due label — updated the DESIGN wireframe/state table and US-01
+    acceptance criterion.
+  - The conversation dump records this restructure and the new state for the
+    next AI.
+
+  Still documentation only — no app code yet. Want me to start implementing
+  following PLAN.md §11?
